@@ -1,0 +1,17 @@
+seed,model,feature,zero_variance_real,zero_variance_synthetic
+42,gan,workclass=Never-worked,False,True
+42,gan,education=Unknown,True,True
+42,gan,marital-status=Unknown,True,True
+42,gan,occupation=Armed-Forces,False,True
+42,gan,relationship=Unknown,True,True
+42,gan,race=Unknown,True,True
+42,gan,sex=Unknown,True,False
+42,gan,native-country=Outlying-US(Guam-USVI-etc),False,True
+42,gan,native-country=Greece,False,True
+42,gan,native-country=Honduras,False,True
+42,gan,native-country=Taiwan,False,True
+42,gan,native-country=Scotland,False,True
+42,gan,native-country=Thailand,False,True
+42,gan,native-country=Yugoslavia,False,True
+42,gan,native-country=Peru,False,True
+42,gan,native-country=Holand-Netherlands,False,True

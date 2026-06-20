@@ -1,0 +1,11 @@
+seed,model,epoch,checkpoint_path,detection_auc,real_auc,synthetic_auc,efficacy_ratio,selected,selection_reason
+123,cgan,70,/home/smadjali/DL/HW4/outputs/checkpoints/cgan_seed_123_epoch_0070.pt,1.0,0.9005183291719114,0.8037154877117683,0.8925031969652855,True,all_detection_tied_selected_highest_efficacy
+123,cgan,20,/home/smadjali/DL/HW4/outputs/checkpoints/cgan_seed_123_epoch_0020.pt,1.0,0.9005183291719114,0.7897166020098636,0.8769578324253126,False,
+123,cgan,30,/home/smadjali/DL/HW4/outputs/checkpoints/cgan_seed_123_epoch_0030.pt,1.0,0.9005183291719114,0.7464366320340066,0.8288966563516885,False,
+123,cgan,60,/home/smadjali/DL/HW4/outputs/checkpoints/cgan_seed_123_epoch_0060.pt,1.0,0.9005183291719114,0.739845378242298,0.8215772564259038,False,
+123,cgan,40,/home/smadjali/DL/HW4/outputs/checkpoints/cgan_seed_123_epoch_0040.pt,1.0,0.9005183291719114,0.6934239646313529,0.7700275965165573,False,
+123,cgan,100,/home/smadjali/DL/HW4/outputs/checkpoints/cgan_seed_123_epoch_0100.pt,1.0,0.9005183291719114,0.6725613766740266,0.7468602857784061,False,
+123,cgan,80,/home/smadjali/DL/HW4/outputs/checkpoints/cgan_seed_123_epoch_0080.pt,1.0,0.9005183291719114,0.6632064959451931,0.7364719567174797,False,
+123,cgan,90,/home/smadjali/DL/HW4/outputs/checkpoints/cgan_seed_123_epoch_0090.pt,1.0,0.9005183291719114,0.6616751098821734,0.7347713960365795,False,
+123,cgan,50,/home/smadjali/DL/HW4/outputs/checkpoints/cgan_seed_123_epoch_0050.pt,1.0,0.9005183291719114,0.5938160969645695,0.6594158916350146,False,
+123,cgan,10,/home/smadjali/DL/HW4/outputs/checkpoints/cgan_seed_123_epoch_0010.pt,1.0,0.9005183291719114,0.5921600616990983,0.6575769115589576,False,

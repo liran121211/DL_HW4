@@ -1,0 +1,3 @@
+seed,strategy,model,detection_auc,efficacy_ratio,mean_entropy_difference,continuous_variance_ratio,categorical_coverage_ratio
+42,softmax,categorical_softmax,1.0,,-1.1032255549087293,0.012457548301801527,0.0002802690582959641
+42,gumbel,categorical_gumbel_softmax,1.0,0.4793446611370426,-0.9856732848372,0.018306901290466988,0.12864349775784753

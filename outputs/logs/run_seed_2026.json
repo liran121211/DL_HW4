@@ -1,0 +1,8 @@
+{
+  "seed": 2026,
+  "train_size": 26048,
+  "test_size": 6513,
+  "input_dim": 113,
+  "gan_synthetic_rows": 26048,
+  "cgan_synthetic_rows": 26048
+}

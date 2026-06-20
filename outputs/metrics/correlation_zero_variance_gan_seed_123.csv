@@ -1,0 +1,14 @@
+seed,model,feature,zero_variance_real,zero_variance_synthetic
+123,gan,workclass=Without-pay,False,True
+123,gan,education=Unknown,True,True
+123,gan,marital-status=Married-AF-spouse,False,True
+123,gan,marital-status=Unknown,True,True
+123,gan,occupation=Armed-Forces,False,True
+123,gan,relationship=Unknown,True,True
+123,gan,race=Unknown,True,True
+123,gan,sex=Unknown,True,True
+123,gan,native-country=Outlying-US(Guam-USVI-etc),False,True
+123,gan,native-country=Honduras,False,True
+123,gan,native-country=Laos,False,True
+123,gan,native-country=Thailand,False,True
+123,gan,native-country=Holand-Netherlands,True,True

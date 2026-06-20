@@ -1,0 +1,3 @@
+model,feature_matching,feature_matching_lambda,detection_auc,efficacy_ratio,continuous_variance_ratio,categorical_coverage_ratio,setting,modification,prediction
+open_ended_baseline,False,0.0,1.0,0.496525190307017,0.018415299608577452,0.13789237668161436,baseline,none,reference setting
+feature_matching_gan,True,1.0,1.0,0.72727304419938,0.006745008325341651,0.08744394618834081,modified,feature_matching,lower detection AUC and similar or better diversity

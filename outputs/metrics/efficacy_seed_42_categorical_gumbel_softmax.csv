@@ -1,0 +1,2 @@
+seed,model,auc_real_train,auc_synthetic_train,efficacy_ratio
+42,categorical_gumbel_softmax,0.906363235385155,0.4344603779327707,0.4793446611370426

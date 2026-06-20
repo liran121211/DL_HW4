@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="8a9001bc-46fb-4840-b353-d9dc91f81dab" name="SLURM BGU">
+        <fileTransfer accessType="SFTP" host="slurm.bgu.ac.il" port="22" sshConfigId="48941e61-8925-4b49-a0ad-0263cefd5bb0" sshConfig="SLURM BGU Main">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

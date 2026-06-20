@@ -1,0 +1,11 @@
+2026-06-19 19:08:53 | INFO | Assignment 4 Adult GAN pipeline starting
+2026-06-19 19:08:53 | INFO | Configuration
+2026-06-19 19:08:53 | INFO |   data_path: /home/smadjali/DL/HW4/data/adult.arff
+2026-06-19 19:08:53 | INFO |   output_dir: /home/smadjali/DL/HW4/outputs
+2026-06-19 19:08:53 | INFO |   seeds: [42, 123, 2026]
+2026-06-19 19:08:53 | INFO |   epochs: 100
+2026-06-19 19:08:53 | INFO |   batch_size: 256
+2026-06-19 19:08:53 | INFO |   categorical_strategy: gumbel_softmax
+2026-06-19 19:08:54 | INFO | Loaded dataset with 32561 rows and 15 columns
+2026-06-19 19:08:54 | INFO | Loaded fixed ARFF categories for 9 nominal attributes
+2026-06-19 19:32:13 | INFO | Pipeline complete. Outputs saved under /home/smadjali/DL/HW4/outputs

@@ -1,0 +1,7 @@
+seed,model,detection_auc
+42,gan,1.0
+42,cgan,1.0
+123,gan,1.0
+123,cgan,1.0
+2026,gan,1.0
+2026,cgan,1.0

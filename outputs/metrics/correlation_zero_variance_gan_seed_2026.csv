@@ -1,0 +1,13 @@
+seed,model,feature,zero_variance_real,zero_variance_synthetic
+2026,gan,workclass=Without-pay,False,True
+2026,gan,education=Unknown,True,True
+2026,gan,marital-status=Unknown,True,True
+2026,gan,occupation=Armed-Forces,False,True
+2026,gan,relationship=Unknown,True,False
+2026,gan,race=Unknown,True,True
+2026,gan,sex=Unknown,True,True
+2026,gan,native-country=Cambodia,False,True
+2026,gan,native-country=Taiwan,False,True
+2026,gan,native-country=Hungary,False,True
+2026,gan,native-country=Hong,False,True
+2026,gan,native-country=Holand-Netherlands,False,True

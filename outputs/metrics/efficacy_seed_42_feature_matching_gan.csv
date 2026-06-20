@@ -1,0 +1,2 @@
+seed,model,auc_real_train,auc_synthetic_train,efficacy_ratio
+42,feature_matching_gan,0.906363235385155,0.6591735493489609,0.72727304419938

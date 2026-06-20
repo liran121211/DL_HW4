@@ -1,0 +1,2 @@
+seed,model,auc_real_train,auc_synthetic_train,efficacy_ratio
+123,cgan,0.9005183291719114,0.8008958879305008,0.889372111578206

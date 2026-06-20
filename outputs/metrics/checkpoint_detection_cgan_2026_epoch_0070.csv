@@ -1,0 +1,5 @@
+seed,model,fold,train_real_size,train_synthetic_size,test_real_size,test_synthetic_size,fold_auc,average_auc
+2026,cgan_checkpoint_epoch_70,1,19536,19536,6512,6512,1.0,0.9999999941046278
+2026,cgan_checkpoint_epoch_70,2,19536,19536,6512,6512,0.9999999999999999,0.9999999941046278
+2026,cgan_checkpoint_epoch_70,3,19536,19536,6512,6512,1.0,0.9999999941046278
+2026,cgan_checkpoint_epoch_70,4,19536,19536,6512,6512,0.9999999764185115,0.9999999941046278

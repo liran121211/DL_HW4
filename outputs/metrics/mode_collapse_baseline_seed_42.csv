@@ -1,0 +1,2 @@
+seed,model,continuous_variance_ratio,real_unique_combinations,synthetic_unique_combinations,categorical_coverage_ratio,synthetic_duplicate_ratio,variance_ratio_age,variance_ratio_fnlwgt,variance_ratio_education-num,variance_ratio_capital-gain,variance_ratio_capital-loss,variance_ratio_hours-per-week
+42,mode_collapse_baseline,0.018395371413761068,3568.0,446.0,0.125,0.0,0.0019497333012589084,0.034667179494255414,0.024619476662711005,0.0028529282417731096,0.000607206181097457,0.04567570460147051

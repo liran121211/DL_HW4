@@ -1,0 +1,2 @@
+seed,model,auc_real_train,auc_synthetic_train,efficacy_ratio
+42,gan_checkpoint_epoch_50,0.906363235385155,0.5871427539671077,0.6478007172451165

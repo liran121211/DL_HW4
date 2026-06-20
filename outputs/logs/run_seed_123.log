@@ -1,0 +1,1408 @@
+2026-06-19 19:21:17 | INFO | Starting seed 123
+2026-06-19 19:21:17 | INFO | Saved split summary to /home/smadjali/DL/HW4/outputs/metrics/split_summary_seed_123.csv
+2026-06-19 19:21:17 | INFO | Train rows=26048 Test rows=6513 Input dim=113
+2026-06-19 19:21:17 | INFO | Label distribution train={0: np.float64(0.7591753685503686), 1: np.float64(0.24082463144963145)}
+2026-06-19 19:21:17 | INFO | Starting gan training
+2026-06-19 19:21:17 | INFO | GAN losses are adversarial and may fluctuate; this is normal.
+2026-06-19 19:21:17 | INFO | seed=123 strategy=gumbel_softmax epochs=100 device=cuda
+2026-06-19 19:21:17 | INFO | Generator parameters: 89075
+2026-06-19 19:21:17 | INFO | Discriminator parameters: 62721
+2026-06-19 19:21:19 | INFO | gan seed=123 epoch=1/100 d_loss=0.6813 g_loss=0.7186 real=0.506 fake=0.488
+2026-06-19 19:21:28 | INFO | gan seed=123 epoch=10/100 d_loss=0.6725 g_loss=0.8280 real=0.464 fake=0.438
+2026-06-19 19:21:37 | INFO | gan seed=123 epoch=20/100 d_loss=0.6498 g_loss=0.9660 real=0.474 fake=0.386
+2026-06-19 19:21:47 | INFO | gan seed=123 epoch=30/100 d_loss=0.6333 g_loss=1.0134 real=0.499 fake=0.376
+2026-06-19 19:21:57 | INFO | gan seed=123 epoch=40/100 d_loss=0.6172 g_loss=1.0120 real=0.530 fake=0.377
+2026-06-19 19:22:06 | INFO | gan seed=123 epoch=50/100 d_loss=0.5428 g_loss=1.2635 real=0.552 fake=0.293
+2026-06-19 19:22:16 | INFO | gan seed=123 epoch=60/100 d_loss=0.4686 g_loss=1.5051 real=0.646 fake=0.243
+2026-06-19 19:22:26 | INFO | gan seed=123 epoch=70/100 d_loss=0.4726 g_loss=1.5466 real=0.659 fake=0.241
+2026-06-19 19:22:36 | INFO | gan seed=123 epoch=80/100 d_loss=0.5269 g_loss=1.3381 real=0.612 fake=0.294
+2026-06-19 19:22:46 | INFO | gan seed=123 epoch=90/100 d_loss=0.5367 g_loss=1.3545 real=0.608 fake=0.291
+2026-06-19 19:22:55 | INFO | gan seed=123 epoch=100/100 d_loss=0.5593 g_loss=1.3206 real=0.583 fake=0.301
+2026-06-19 19:22:56 | INFO | Finished gan in 98.13 seconds
+2026-06-19 19:22:56 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_checkpoint_epoch_10_123.csv
+2026-06-19 19:22:56 | INFO | Top category frequency mismatches for gan_checkpoint_epoch_10 seed=123
+2026-06-19 19:22:56 | INFO |   sex=Male real=0.668689 synthetic=0.009905 abs_diff=0.658784
+2026-06-19 19:22:56 | INFO |   sex=Female real=0.331311 synthetic=0.990095 abs_diff=0.658784
+2026-06-19 19:22:56 | INFO |   education=HS-grad real=0.320716 synthetic=0.870393 abs_diff=0.549678
+2026-06-19 19:22:56 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.794648 abs_diff=0.466370
+2026-06-19 19:22:56 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.013437 abs_diff=0.448019
+2026-06-19 19:22:56 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.652181 abs_diff=0.398725
+2026-06-19 19:22:56 | INFO |   relationship=Husband real=0.405329 synthetic=0.010020 abs_diff=0.395309
+2026-06-19 19:22:56 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.373963 abs_diff=0.259444
+2026-06-19 19:22:56 | INFO |   income=>50K real=0.240825 synthetic=0.000499 abs_diff=0.240326
+2026-06-19 19:22:56 | INFO |   income=<=50K real=0.759175 synthetic=0.999501 abs_diff=0.240326
+2026-06-19 19:22:56 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.288314 abs_diff=0.184045
+2026-06-19 19:22:56 | INFO |   education=Some-college real=0.224816 synthetic=0.053517 abs_diff=0.171299
+2026-06-19 19:22:56 | INFO |   workclass=Private real=0.696176 synthetic=0.863521 abs_diff=0.167345
+2026-06-19 19:22:56 | INFO |   race=White real=0.853501 synthetic=0.703662 abs_diff=0.149839
+2026-06-19 19:22:56 | INFO |   education=Bachelors real=0.166040 synthetic=0.019119 abs_diff=0.146921
+2026-06-19 19:22:56 | INFO |   relationship=Own-child real=0.156787 synthetic=0.029714 abs_diff=0.127073
+2026-06-19 19:22:56 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.003570 abs_diff=0.122428
+2026-06-19 19:22:56 | INFO |   race=Black real=0.096706 synthetic=0.218980 abs_diff=0.122274
+2026-06-19 19:22:56 | INFO |   occupation=Unknown real=0.057548 synthetic=0.163007 abs_diff=0.105459
+2026-06-19 19:22:56 | INFO |   native-country=United-States real=0.895577 synthetic=0.995278 abs_diff=0.099701
+2026-06-19 19:22:56 | INFO | Decoded synthetic validation passed for gan_checkpoint_epoch_10 seed=123
+2026-06-19 19:22:56 | INFO | Normalized evaluation rows for gan_checkpoint_epoch_10 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:22:56 | INFO | Evaluation sanity check for gan_checkpoint_epoch_10 seed=123
+2026-06-19 19:22:56 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:22:56 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:22:56 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:22:56 | INFO | Number of evaluation columns: 115
+2026-06-19 19:22:56 | INFO | Real zero-variance columns for gan_checkpoint_epoch_10 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:22:56 | INFO | Synthetic zero-variance columns for gan_checkpoint_epoch_10 seed=123: ['workclass=Without-pay', 'education=Preschool', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Puerto-Rico', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=Iran', 'native-country=Honduras', 'native-country=Italy', 'native-country=Poland', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:22:56 | INFO | Columns zero-variance only in synthetic for gan_checkpoint_epoch_10 seed=123: ['workclass=Without-pay', 'education=Preschool', 'marital-status=Married-AF-spouse', 'native-country=Puerto-Rico', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=Iran', 'native-country=Honduras', 'native-country=Italy', 'native-country=Poland', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:22:56 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_checkpoint_epoch_10_123.csv
+2026-06-19 19:22:57 | INFO | Detection gan_checkpoint_epoch_10 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:22:57 | INFO | Detection gan_checkpoint_epoch_10 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:22:58 | INFO | Detection gan_checkpoint_epoch_10 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:22:58 | INFO | Detection gan_checkpoint_epoch_10 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:22:58 | INFO | Detection gan_checkpoint_epoch_10 seed=123 average AUC=1.0000
+2026-06-19 19:22:59 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_checkpoint_epoch_10_123.csv
+2026-06-19 19:22:59 | INFO | Top 20 detection features for gan_checkpoint_epoch_10 seed=123
+2026-06-19 19:22:59 | INFO |   capital-loss | importance=0.196748 real_mean=-0.000000 synthetic_mean=-0.697794 abs_mean_diff=0.697794
+2026-06-19 19:22:59 | INFO |   hours-per-week | importance=0.167682 real_mean=0.000000 synthetic_mean=-1.480945 abs_mean_diff=1.480945
+2026-06-19 19:22:59 | INFO |   education-num | importance=0.138362 real_mean=-0.000000 synthetic_mean=-0.843568 abs_mean_diff=0.843568
+2026-06-19 19:22:59 | INFO |   fnlwgt | importance=0.135426 real_mean=-0.000000 synthetic_mean=0.775017 abs_mean_diff=0.775017
+2026-06-19 19:22:59 | INFO |   capital-gain | importance=0.112135 real_mean=-0.000000 synthetic_mean=-0.078507 abs_mean_diff=0.078507
+2026-06-19 19:22:59 | INFO |   sex=Female | importance=0.054777 real_mean=0.331311 synthetic_mean=0.990095 abs_mean_diff=0.658784
+2026-06-19 19:22:59 | INFO |   age | importance=0.039081 real_mean=0.000000 synthetic_mean=-0.420995 abs_mean_diff=0.420995
+2026-06-19 19:22:59 | INFO |   sex=Male | importance=0.035647 real_mean=0.668689 synthetic_mean=0.009905 abs_mean_diff=0.658784
+2026-06-19 19:22:59 | INFO |   marital-status=Married-civ-spouse | importance=0.027281 real_mean=0.461456 synthetic_mean=0.013437 abs_mean_diff=0.448019
+2026-06-19 19:22:59 | INFO |   education=HS-grad | importance=0.026922 real_mean=0.320716 synthetic_mean=0.870393 abs_mean_diff=0.549677
+2026-06-19 19:22:59 | INFO |   marital-status=Never-married | importance=0.010426 real_mean=0.328279 synthetic_mean=0.794648 abs_mean_diff=0.466370
+2026-06-19 19:22:59 | INFO |   relationship=Not-in-family | importance=0.010139 real_mean=0.253455 synthetic_mean=0.652181 abs_mean_diff=0.398725
+2026-06-19 19:22:59 | INFO |   income=>50K | importance=0.007436 real_mean=0.240825 synthetic_mean=0.000499 abs_mean_diff=0.240326
+2026-06-19 19:22:59 | INFO |   relationship=Own-child | importance=0.004953 real_mean=0.156787 synthetic_mean=0.029714 abs_mean_diff=0.127073
+2026-06-19 19:22:59 | INFO |   relationship=Husband | importance=0.004896 real_mean=0.405329 synthetic_mean=0.010020 abs_mean_diff=0.395309
+2026-06-19 19:22:59 | INFO |   income=<=50K | importance=0.004135 real_mean=0.759175 synthetic_mean=0.999501 abs_mean_diff=0.240326
+2026-06-19 19:22:59 | INFO |   occupation=Adm-clerical | importance=0.003778 real_mean=0.114519 synthetic_mean=0.373963 abs_mean_diff=0.259444
+2026-06-19 19:22:59 | INFO |   education=Some-college | importance=0.002534 real_mean=0.224816 synthetic_mean=0.053517 abs_mean_diff=0.171299
+2026-06-19 19:22:59 | INFO |   native-country=United-States | importance=0.002451 real_mean=0.895577 synthetic_mean=0.995278 abs_mean_diff=0.099701
+2026-06-19 19:22:59 | INFO |   education=Bachelors | importance=0.001801 real_mean=0.166040 synthetic_mean=0.019119 abs_mean_diff=0.146921
+2026-06-19 19:23:00 | INFO | Efficacy gan_checkpoint_epoch_10 seed=123 real_auc=0.9005 synthetic_auc=0.4405 ratio=0.4891
+2026-06-19 19:23:00 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_checkpoint_epoch_20_123.csv
+2026-06-19 19:23:00 | INFO | Top category frequency mismatches for gan_checkpoint_epoch_20 seed=123
+2026-06-19 19:23:00 | INFO |   sex=Male real=0.668689 synthetic=0.001382 abs_diff=0.667307
+2026-06-19 19:23:00 | INFO |   sex=Female real=0.331311 synthetic=0.998618 abs_diff=0.667307
+2026-06-19 19:23:00 | INFO |   education=HS-grad real=0.320716 synthetic=0.980459 abs_diff=0.659744
+2026-06-19 19:23:00 | INFO |   relationship=Husband real=0.405329 synthetic=0.998196 abs_diff=0.592867
+2026-06-19 19:23:00 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.998848 abs_diff=0.537393
+2026-06-19 19:23:00 | INFO |   occupation=Unknown real=0.057548 synthetic=0.520846 abs_diff=0.463299
+2026-06-19 19:23:00 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.000269 abs_diff=0.328010
+2026-06-19 19:23:00 | INFO |   workclass=Private real=0.696176 synthetic=0.996123 abs_diff=0.299946
+2026-06-19 19:23:00 | INFO |   race=Asian-Pac-Islander real=0.031519 synthetic=0.314688 abs_diff=0.283170
+2026-06-19 19:23:00 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.000960 abs_diff=0.252495
+2026-06-19 19:23:00 | INFO |   income=>50K real=0.240825 synthetic=0.001420 abs_diff=0.239404
+2026-06-19 19:23:00 | INFO |   income=<=50K real=0.759175 synthetic=0.998580 abs_diff=0.239404
+2026-06-19 19:23:00 | INFO |   education=Some-college real=0.224816 synthetic=0.018773 abs_diff=0.206043
+2026-06-19 19:23:00 | INFO |   race=White real=0.853501 synthetic=0.682701 abs_diff=0.170800
+2026-06-19 19:23:00 | INFO |   education=Bachelors real=0.166040 synthetic=0.000384 abs_diff=0.165656
+2026-06-19 19:23:00 | INFO |   relationship=Own-child real=0.156787 synthetic=0.000038 abs_diff=0.156749
+2026-06-19 19:23:00 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.000384 abs_diff=0.134751
+2026-06-19 19:23:00 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.000038 abs_diff=0.127879
+2026-06-19 19:23:00 | INFO |   occupation=Exec-managerial real=0.123196 synthetic=0.011325 abs_diff=0.111870
+2026-06-19 19:23:00 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.000077 abs_diff=0.104192
+2026-06-19 19:23:00 | INFO | Decoded synthetic validation passed for gan_checkpoint_epoch_20 seed=123
+2026-06-19 19:23:00 | INFO | Normalized evaluation rows for gan_checkpoint_epoch_20 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:23:00 | INFO | Evaluation sanity check for gan_checkpoint_epoch_20 seed=123
+2026-06-19 19:23:00 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:23:00 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:23:00 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:23:00 | INFO | Number of evaluation columns: 115
+2026-06-19 19:23:01 | INFO | Real zero-variance columns for gan_checkpoint_epoch_20 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:01 | INFO | Synthetic zero-variance columns for gan_checkpoint_epoch_20 seed=123: ['workclass=Self-emp-not-inc', 'workclass=Federal-gov', 'workclass=Without-pay', 'workclass=Never-worked', 'education=11th', 'education=9th', 'education=7th-8th', 'education=12th', 'education=Masters', 'education=1st-4th', 'education=Doctorate', 'education=5th-6th', 'education=Preschool', 'education=Unknown', 'marital-status=Separated', 'marital-status=Married-spouse-absent', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Priv-house-serv', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Amer-Indian-Eskimo', 'race=Other', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Canada', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Iran', 'native-country=Honduras', 'native-country=Italy', 'native-country=Poland', 'native-country=Jamaica', 'native-country=Vietnam', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands', 'native-country=Unknown']
+2026-06-19 19:23:01 | INFO | Columns zero-variance only in synthetic for gan_checkpoint_epoch_20 seed=123: ['workclass=Self-emp-not-inc', 'workclass=Federal-gov', 'workclass=Without-pay', 'workclass=Never-worked', 'education=11th', 'education=9th', 'education=7th-8th', 'education=12th', 'education=Masters', 'education=1st-4th', 'education=Doctorate', 'education=5th-6th', 'education=Preschool', 'marital-status=Separated', 'marital-status=Married-spouse-absent', 'marital-status=Married-AF-spouse', 'occupation=Priv-house-serv', 'occupation=Armed-Forces', 'race=Amer-Indian-Eskimo', 'race=Other', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Canada', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Iran', 'native-country=Honduras', 'native-country=Italy', 'native-country=Poland', 'native-country=Jamaica', 'native-country=Vietnam', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Unknown']
+2026-06-19 19:23:01 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_checkpoint_epoch_20_123.csv
+2026-06-19 19:23:01 | INFO | Detection gan_checkpoint_epoch_20 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:23:01 | INFO | Detection gan_checkpoint_epoch_20 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:23:02 | INFO | Detection gan_checkpoint_epoch_20 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:23:02 | INFO | Detection gan_checkpoint_epoch_20 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:23:02 | INFO | Detection gan_checkpoint_epoch_20 seed=123 average AUC=1.0000
+2026-06-19 19:23:03 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_checkpoint_epoch_20_123.csv
+2026-06-19 19:23:03 | INFO | Top 20 detection features for gan_checkpoint_epoch_20 seed=123
+2026-06-19 19:23:03 | INFO |   capital-loss | importance=0.168647 real_mean=-0.000000 synthetic_mean=-0.568018 abs_mean_diff=0.568018
+2026-06-19 19:23:03 | INFO |   capital-gain | importance=0.161686 real_mean=-0.000000 synthetic_mean=0.778338 abs_mean_diff=0.778338
+2026-06-19 19:23:03 | INFO |   fnlwgt | importance=0.159860 real_mean=-0.000000 synthetic_mean=3.382626 abs_mean_diff=3.382626
+2026-06-19 19:23:03 | INFO |   hours-per-week | importance=0.134810 real_mean=0.000000 synthetic_mean=-3.158973 abs_mean_diff=3.158973
+2026-06-19 19:23:03 | INFO |   education-num | importance=0.099845 real_mean=-0.000000 synthetic_mean=-1.442682 abs_mean_diff=1.442682
+2026-06-19 19:23:03 | INFO |   sex=Female | importance=0.053741 real_mean=0.331311 synthetic_mean=0.998618 abs_mean_diff=0.667307
+2026-06-19 19:23:03 | INFO |   marital-status=Married-civ-spouse | importance=0.040406 real_mean=0.461456 synthetic_mean=0.998848 abs_mean_diff=0.537392
+2026-06-19 19:23:03 | INFO |   sex=Male | importance=0.040007 real_mean=0.668689 synthetic_mean=0.001382 abs_mean_diff=0.667307
+2026-06-19 19:23:03 | INFO |   education=HS-grad | importance=0.039887 real_mean=0.320716 synthetic_mean=0.980459 abs_mean_diff=0.659744
+2026-06-19 19:23:03 | INFO |   age | importance=0.015974 real_mean=0.000000 synthetic_mean=0.007215 abs_mean_diff=0.007215
+2026-06-19 19:23:03 | INFO |   relationship=Husband | importance=0.012019 real_mean=0.405329 synthetic_mean=0.998196 abs_mean_diff=0.592867
+2026-06-19 19:23:03 | INFO |   occupation=Unknown | importance=0.010035 real_mean=0.057548 synthetic_mean=0.520846 abs_mean_diff=0.463299
+2026-06-19 19:23:03 | INFO |   income=>50K | importance=0.007777 real_mean=0.240825 synthetic_mean=0.001420 abs_mean_diff=0.239404
+2026-06-19 19:23:03 | INFO |   marital-status=Never-married | importance=0.007670 real_mean=0.328279 synthetic_mean=0.000269 abs_mean_diff=0.328010
+2026-06-19 19:23:03 | INFO |   relationship=Not-in-family | importance=0.007468 real_mean=0.253455 synthetic_mean=0.000960 abs_mean_diff=0.252495
+2026-06-19 19:23:03 | INFO |   workclass=Private | importance=0.007243 real_mean=0.696176 synthetic_mean=0.996123 abs_mean_diff=0.299946
+2026-06-19 19:23:03 | INFO |   income=<=50K | importance=0.005364 real_mean=0.759175 synthetic_mean=0.998580 abs_mean_diff=0.239404
+2026-06-19 19:23:03 | INFO |   race=Asian-Pac-Islander | importance=0.004479 real_mean=0.031519 synthetic_mean=0.314688 abs_mean_diff=0.283170
+2026-06-19 19:23:03 | INFO |   education=Some-college | importance=0.003116 real_mean=0.224816 synthetic_mean=0.018773 abs_mean_diff=0.206043
+2026-06-19 19:23:03 | INFO |   relationship=Unmarried | importance=0.002328 real_mean=0.104269 synthetic_mean=0.000077 abs_mean_diff=0.104192
+2026-06-19 19:23:04 | INFO | Efficacy gan_checkpoint_epoch_20 seed=123 real_auc=0.9005 synthetic_auc=0.4356 ratio=0.4837
+2026-06-19 19:23:04 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_checkpoint_epoch_30_123.csv
+2026-06-19 19:23:04 | INFO | Top category frequency mismatches for gan_checkpoint_epoch_30 seed=123
+2026-06-19 19:23:04 | INFO |   income=<=50K real=0.759175 synthetic=0.092368 abs_diff=0.666807
+2026-06-19 19:23:04 | INFO |   income=>50K real=0.240825 synthetic=0.907632 abs_diff=0.666807
+2026-06-19 19:23:04 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.718635 abs_diff=0.590717
+2026-06-19 19:23:04 | INFO |   relationship=Husband real=0.405329 synthetic=0.993282 abs_diff=0.587953
+2026-06-19 19:23:04 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.990594 abs_diff=0.529139
+2026-06-19 19:23:04 | INFO |   native-country=United-States real=0.895577 synthetic=0.399186 abs_diff=0.496391
+2026-06-19 19:23:04 | INFO |   education=Bachelors real=0.166040 synthetic=0.649455 abs_diff=0.483415
+2026-06-19 19:23:04 | INFO |   workclass=Private real=0.696176 synthetic=0.358338 abs_diff=0.337838
+2026-06-19 19:23:04 | INFO |   workclass=Federal-gov real=0.029139 synthetic=0.359490 abs_diff=0.330352
+2026-06-19 19:23:04 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.001267 abs_diff=0.327012
+2026-06-19 19:23:04 | INFO |   education=HS-grad real=0.320716 synthetic=0.021268 abs_diff=0.299447
+2026-06-19 19:23:04 | INFO |   native-country=Canada real=0.003801 synthetic=0.278179 abs_diff=0.274378
+2026-06-19 19:23:04 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.000537 abs_diff=0.252918
+2026-06-19 19:23:04 | INFO |   education=Some-college real=0.224816 synthetic=0.007985 abs_diff=0.216830
+2026-06-19 19:23:04 | INFO |   relationship=Own-child real=0.156787 synthetic=0.000154 abs_diff=0.156634
+2026-06-19 19:23:04 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.000346 abs_diff=0.134790
+2026-06-19 19:23:04 | INFO |   education=Assoc-acdm real=0.032210 synthetic=0.155674 abs_diff=0.123464
+2026-06-19 19:23:04 | INFO |   workclass=Self-emp-inc real=0.034206 synthetic=0.152104 abs_diff=0.117898
+2026-06-19 19:23:04 | INFO |   native-country=Germany real=0.004300 synthetic=0.111371 abs_diff=0.107072
+2026-06-19 19:23:04 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.000269 abs_diff=0.104000
+2026-06-19 19:23:04 | INFO | Decoded synthetic validation passed for gan_checkpoint_epoch_30 seed=123
+2026-06-19 19:23:05 | INFO | Normalized evaluation rows for gan_checkpoint_epoch_30 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:23:05 | INFO | Evaluation sanity check for gan_checkpoint_epoch_30 seed=123
+2026-06-19 19:23:05 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:23:05 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:23:05 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:23:05 | INFO | Number of evaluation columns: 115
+2026-06-19 19:23:05 | INFO | Real zero-variance columns for gan_checkpoint_epoch_30 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:05 | INFO | Synthetic zero-variance columns for gan_checkpoint_epoch_30 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Preschool', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=Greece', 'native-country=Honduras', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Hungary', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:05 | INFO | Columns zero-variance only in synthetic for gan_checkpoint_epoch_30 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Preschool', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=Greece', 'native-country=Honduras', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Hungary', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Hong']
+2026-06-19 19:23:05 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_checkpoint_epoch_30_123.csv
+2026-06-19 19:23:05 | INFO | Detection gan_checkpoint_epoch_30 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:23:06 | INFO | Detection gan_checkpoint_epoch_30 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:23:06 | INFO | Detection gan_checkpoint_epoch_30 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:23:07 | INFO | Detection gan_checkpoint_epoch_30 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:23:07 | INFO | Detection gan_checkpoint_epoch_30 seed=123 average AUC=1.0000
+2026-06-19 19:23:08 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_checkpoint_epoch_30_123.csv
+2026-06-19 19:23:08 | INFO | Top 20 detection features for gan_checkpoint_epoch_30 seed=123
+2026-06-19 19:23:08 | INFO |   capital-gain | importance=0.262657 real_mean=-0.000000 synthetic_mean=-0.599904 abs_mean_diff=0.599904
+2026-06-19 19:23:08 | INFO |   capital-loss | importance=0.173857 real_mean=-0.000000 synthetic_mean=-0.108548 abs_mean_diff=0.108548
+2026-06-19 19:23:08 | INFO |   hours-per-week | importance=0.121717 real_mean=0.000000 synthetic_mean=0.591484 abs_mean_diff=0.591484
+2026-06-19 19:23:08 | INFO |   education-num | importance=0.102442 real_mean=-0.000000 synthetic_mean=0.840115 abs_mean_diff=0.840115
+2026-06-19 19:23:08 | INFO |   fnlwgt | importance=0.060446 real_mean=-0.000000 synthetic_mean=-0.472524 abs_mean_diff=0.472524
+2026-06-19 19:23:08 | INFO |   age | importance=0.048186 real_mean=0.000000 synthetic_mean=-0.545971 abs_mean_diff=0.545971
+2026-06-19 19:23:08 | INFO |   income=<=50K | importance=0.043331 real_mean=0.759175 synthetic_mean=0.092368 abs_mean_diff=0.666807
+2026-06-19 19:23:08 | INFO |   marital-status=Married-civ-spouse | importance=0.034329 real_mean=0.461456 synthetic_mean=0.990594 abs_mean_diff=0.529139
+2026-06-19 19:23:08 | INFO |   income=>50K | importance=0.029368 real_mean=0.240825 synthetic_mean=0.907632 abs_mean_diff=0.666807
+2026-06-19 19:23:08 | INFO |   relationship=Husband | importance=0.024114 real_mean=0.405329 synthetic_mean=0.993282 abs_mean_diff=0.587953
+2026-06-19 19:23:08 | INFO |   occupation=Prof-specialty | importance=0.019157 real_mean=0.127918 synthetic_mean=0.718635 abs_mean_diff=0.590717
+2026-06-19 19:23:08 | INFO |   marital-status=Never-married | importance=0.010785 real_mean=0.328279 synthetic_mean=0.001267 abs_mean_diff=0.327012
+2026-06-19 19:23:08 | INFO |   native-country=United-States | importance=0.008227 real_mean=0.895577 synthetic_mean=0.399186 abs_mean_diff=0.496391
+2026-06-19 19:23:08 | INFO |   education=HS-grad | importance=0.008145 real_mean=0.320716 synthetic_mean=0.021268 abs_mean_diff=0.299447
+2026-06-19 19:23:08 | INFO |   workclass=Federal-gov | importance=0.008117 real_mean=0.029139 synthetic_mean=0.359490 abs_mean_diff=0.330352
+2026-06-19 19:23:08 | INFO |   relationship=Not-in-family | importance=0.007083 real_mean=0.253455 synthetic_mean=0.000537 abs_mean_diff=0.252918
+2026-06-19 19:23:08 | INFO |   native-country=Canada | importance=0.006060 real_mean=0.003801 synthetic_mean=0.278179 abs_mean_diff=0.274378
+2026-06-19 19:23:08 | INFO |   education=Bachelors | importance=0.004809 real_mean=0.166040 synthetic_mean=0.649455 abs_mean_diff=0.483415
+2026-06-19 19:23:08 | INFO |   education=Some-college | importance=0.003724 real_mean=0.224816 synthetic_mean=0.007985 abs_mean_diff=0.216830
+2026-06-19 19:23:08 | INFO |   relationship=Own-child | importance=0.003032 real_mean=0.156787 synthetic_mean=0.000154 abs_mean_diff=0.156634
+2026-06-19 19:23:09 | INFO | Efficacy gan_checkpoint_epoch_30 seed=123 real_auc=0.9005 synthetic_auc=0.4193 ratio=0.4656
+2026-06-19 19:23:09 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_checkpoint_epoch_40_123.csv
+2026-06-19 19:23:09 | INFO | Top category frequency mismatches for gan_checkpoint_epoch_40 seed=123
+2026-06-19 19:23:09 | INFO |   relationship=Husband real=0.405329 synthetic=0.969019 abs_diff=0.563690
+2026-06-19 19:23:09 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.988291 abs_diff=0.526835
+2026-06-19 19:23:09 | INFO |   education=HS-grad real=0.320716 synthetic=0.792230 abs_diff=0.471514
+2026-06-19 19:23:09 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.001958 abs_diff=0.326321
+2026-06-19 19:23:09 | INFO |   sex=Male real=0.668689 synthetic=0.986179 abs_diff=0.317491
+2026-06-19 19:23:09 | INFO |   sex=Female real=0.331311 synthetic=0.013821 abs_diff=0.317491
+2026-06-19 19:23:09 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.012055 abs_diff=0.241400
+2026-06-19 19:23:09 | INFO |   workclass=Private real=0.696176 synthetic=0.923871 abs_diff=0.227695
+2026-06-19 19:23:09 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.276797 abs_diff=0.162277
+2026-06-19 19:23:09 | INFO |   relationship=Own-child real=0.156787 synthetic=0.000806 abs_diff=0.155981
+2026-06-19 19:23:09 | INFO |   income=>50K real=0.240825 synthetic=0.085074 abs_diff=0.155751
+2026-06-19 19:23:09 | INFO |   income=<=50K real=0.759175 synthetic=0.914926 abs_diff=0.155751
+2026-06-19 19:23:09 | INFO |   race=White real=0.853501 synthetic=0.998695 abs_diff=0.145193
+2026-06-19 19:23:09 | INFO |   education=Bachelors real=0.166040 synthetic=0.023265 abs_diff=0.142775
+2026-06-19 19:23:09 | INFO |   occupation=Machine-op-inspct real=0.061847 synthetic=0.198173 abs_diff=0.136325
+2026-06-19 19:23:09 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.000230 abs_diff=0.134905
+2026-06-19 19:23:09 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.014089 abs_diff=0.111909
+2026-06-19 19:23:09 | INFO |   native-country=United-States real=0.895577 synthetic=0.999040 abs_diff=0.103463
+2026-06-19 19:23:09 | INFO |   race=Black real=0.096706 synthetic=0.000960 abs_diff=0.095746
+2026-06-19 19:23:09 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.012400 abs_diff=0.091869
+2026-06-19 19:23:09 | INFO | Decoded synthetic validation passed for gan_checkpoint_epoch_40 seed=123
+2026-06-19 19:23:10 | INFO | Normalized evaluation rows for gan_checkpoint_epoch_40 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:23:10 | INFO | Evaluation sanity check for gan_checkpoint_epoch_40 seed=123
+2026-06-19 19:23:10 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:23:10 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:23:10 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:23:10 | INFO | Number of evaluation columns: 115
+2026-06-19 19:23:10 | INFO | Real zero-variance columns for gan_checkpoint_epoch_40 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:10 | INFO | Synthetic zero-variance columns for gan_checkpoint_epoch_40 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=1st-4th', 'education=Preschool', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Canada', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Greece', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Italy', 'native-country=Poland', 'native-country=Jamaica', 'native-country=Vietnam', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:10 | INFO | Columns zero-variance only in synthetic for gan_checkpoint_epoch_40 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=1st-4th', 'education=Preschool', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Canada', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Greece', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Italy', 'native-country=Poland', 'native-country=Jamaica', 'native-country=Vietnam', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:23:10 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_checkpoint_epoch_40_123.csv
+2026-06-19 19:23:10 | INFO | Detection gan_checkpoint_epoch_40 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:23:11 | INFO | Detection gan_checkpoint_epoch_40 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:23:11 | INFO | Detection gan_checkpoint_epoch_40 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:23:12 | INFO | Detection gan_checkpoint_epoch_40 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:23:12 | INFO | Detection gan_checkpoint_epoch_40 seed=123 average AUC=1.0000
+2026-06-19 19:23:13 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_checkpoint_epoch_40_123.csv
+2026-06-19 19:23:13 | INFO | Top 20 detection features for gan_checkpoint_epoch_40 seed=123
+2026-06-19 19:23:13 | INFO |   capital-gain | importance=0.267794 real_mean=-0.000000 synthetic_mean=-0.275248 abs_mean_diff=0.275248
+2026-06-19 19:23:13 | INFO |   capital-loss | importance=0.159777 real_mean=-0.000000 synthetic_mean=-0.057595 abs_mean_diff=0.057595
+2026-06-19 19:23:13 | INFO |   hours-per-week | importance=0.155420 real_mean=0.000000 synthetic_mean=1.676082 abs_mean_diff=1.676082
+2026-06-19 19:23:13 | INFO |   education-num | importance=0.119383 real_mean=-0.000000 synthetic_mean=-1.771750 abs_mean_diff=1.771750
+2026-06-19 19:23:13 | INFO |   fnlwgt | importance=0.094796 real_mean=-0.000000 synthetic_mean=-1.056476 abs_mean_diff=1.056476
+2026-06-19 19:23:13 | INFO |   age | importance=0.050382 real_mean=0.000000 synthetic_mean=0.178961 abs_mean_diff=0.178961
+2026-06-19 19:23:13 | INFO |   marital-status=Married-civ-spouse | importance=0.043427 real_mean=0.461456 synthetic_mean=0.988291 abs_mean_diff=0.526835
+2026-06-19 19:23:13 | INFO |   relationship=Husband | importance=0.018347 real_mean=0.405329 synthetic_mean=0.969019 abs_mean_diff=0.563690
+2026-06-19 19:23:13 | INFO |   education=HS-grad | importance=0.017641 real_mean=0.320716 synthetic_mean=0.792230 abs_mean_diff=0.471514
+2026-06-19 19:23:13 | INFO |   sex=Female | importance=0.008845 real_mean=0.331311 synthetic_mean=0.013821 abs_mean_diff=0.317491
+2026-06-19 19:23:13 | INFO |   marital-status=Never-married | importance=0.007693 real_mean=0.328279 synthetic_mean=0.001958 abs_mean_diff=0.326321
+2026-06-19 19:23:13 | INFO |   sex=Male | importance=0.007105 real_mean=0.668689 synthetic_mean=0.986179 abs_mean_diff=0.317491
+2026-06-19 19:23:13 | INFO |   relationship=Not-in-family | importance=0.007027 real_mean=0.253455 synthetic_mean=0.012055 abs_mean_diff=0.241400
+2026-06-19 19:23:13 | INFO |   race=White | importance=0.004796 real_mean=0.853501 synthetic_mean=0.998695 abs_mean_diff=0.145194
+2026-06-19 19:23:13 | INFO |   workclass=Private | importance=0.003967 real_mean=0.696176 synthetic_mean=0.923871 abs_mean_diff=0.227695
+2026-06-19 19:23:13 | INFO |   relationship=Own-child | importance=0.003542 real_mean=0.156787 synthetic_mean=0.000806 abs_mean_diff=0.155981
+2026-06-19 19:23:13 | INFO |   income=<=50K | importance=0.003486 real_mean=0.759175 synthetic_mean=0.914926 abs_mean_diff=0.155751
+2026-06-19 19:23:13 | INFO |   income=>50K | importance=0.003285 real_mean=0.240825 synthetic_mean=0.085074 abs_mean_diff=0.155751
+2026-06-19 19:23:13 | INFO |   occupation=Craft-repair | importance=0.002550 real_mean=0.125998 synthetic_mean=0.014089 abs_mean_diff=0.111909
+2026-06-19 19:23:13 | INFO |   native-country=United-States | importance=0.002496 real_mean=0.895577 synthetic_mean=0.999040 abs_mean_diff=0.103463
+2026-06-19 19:23:14 | INFO | Efficacy gan_checkpoint_epoch_40 seed=123 real_auc=0.9005 synthetic_auc=0.5445 ratio=0.6047
+2026-06-19 19:23:15 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_checkpoint_epoch_50_123.csv
+2026-06-19 19:23:15 | INFO | Top category frequency mismatches for gan_checkpoint_epoch_50 seed=123
+2026-06-19 19:23:15 | INFO |   relationship=Wife real=0.049294 synthetic=0.658899 abs_diff=0.609605
+2026-06-19 19:23:15 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.857110 abs_diff=0.395654
+2026-06-19 19:23:15 | INFO |   education=Masters real=0.052710 synthetic=0.346668 abs_diff=0.293957
+2026-06-19 19:23:15 | INFO |   occupation=Exec-managerial real=0.123196 synthetic=0.406135 abs_diff=0.282939
+2026-06-19 19:23:15 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.054860 abs_diff=0.273418
+2026-06-19 19:23:15 | INFO |   education=HS-grad real=0.320716 synthetic=0.058008 abs_diff=0.262707
+2026-06-19 19:23:15 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.005183 abs_diff=0.248272
+2026-06-19 19:23:15 | INFO |   relationship=Own-child real=0.156787 synthetic=0.003033 abs_diff=0.153755
+2026-06-19 19:23:15 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.256027 abs_diff=0.141508
+2026-06-19 19:23:15 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.003071 abs_diff=0.132064
+2026-06-19 19:23:15 | INFO |   workclass=Private real=0.696176 synthetic=0.797412 abs_diff=0.101236
+2026-06-19 19:23:15 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.004223 abs_diff=0.100046
+2026-06-19 19:23:15 | INFO |   occupation=Other-service real=0.102887 synthetic=0.015395 abs_diff=0.087492
+2026-06-19 19:23:15 | INFO |   native-country=United-States real=0.895577 synthetic=0.975584 abs_diff=0.080006
+2026-06-19 19:23:15 | INFO |   relationship=Husband real=0.405329 synthetic=0.327280 abs_diff=0.078048
+2026-06-19 19:23:15 | INFO |   occupation=Sales real=0.112101 synthetic=0.034667 abs_diff=0.077434
+2026-06-19 19:23:15 | INFO |   race=White real=0.853501 synthetic=0.928747 abs_diff=0.075246
+2026-06-19 19:23:15 | INFO |   education=Some-college real=0.224816 synthetic=0.297374 abs_diff=0.072558
+2026-06-19 19:23:15 | INFO |   education=Doctorate real=0.012669 synthetic=0.070831 abs_diff=0.058162
+2026-06-19 19:23:15 | INFO |   workclass=Unknown real=0.057317 synthetic=0.003532 abs_diff=0.053785
+2026-06-19 19:23:15 | INFO | Decoded synthetic validation passed for gan_checkpoint_epoch_50 seed=123
+2026-06-19 19:23:15 | INFO | Normalized evaluation rows for gan_checkpoint_epoch_50 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:23:15 | INFO | Evaluation sanity check for gan_checkpoint_epoch_50 seed=123
+2026-06-19 19:23:15 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:23:15 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:23:15 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:23:15 | INFO | Number of evaluation columns: 115
+2026-06-19 19:23:15 | INFO | Real zero-variance columns for gan_checkpoint_epoch_50 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:15 | INFO | Synthetic zero-variance columns for gan_checkpoint_epoch_50 seed=123: ['workclass=Never-worked', 'education=Unknown', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=China', 'native-country=Honduras', 'native-country=Vietnam', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Hungary', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:15 | INFO | Columns zero-variance only in synthetic for gan_checkpoint_epoch_50 seed=123: ['workclass=Never-worked', 'occupation=Armed-Forces', 'native-country=China', 'native-country=Honduras', 'native-country=Vietnam', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Hungary', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru']
+2026-06-19 19:23:15 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_checkpoint_epoch_50_123.csv
+2026-06-19 19:23:15 | INFO | Detection gan_checkpoint_epoch_50 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:23:16 | INFO | Detection gan_checkpoint_epoch_50 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:23:17 | INFO | Detection gan_checkpoint_epoch_50 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:23:17 | INFO | Detection gan_checkpoint_epoch_50 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:23:17 | INFO | Detection gan_checkpoint_epoch_50 seed=123 average AUC=1.0000
+2026-06-19 19:23:18 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_checkpoint_epoch_50_123.csv
+2026-06-19 19:23:18 | INFO | Top 20 detection features for gan_checkpoint_epoch_50 seed=123
+2026-06-19 19:23:18 | INFO |   capital-gain | importance=0.236440 real_mean=-0.000000 synthetic_mean=0.471353 abs_mean_diff=0.471353
+2026-06-19 19:23:18 | INFO |   capital-loss | importance=0.232110 real_mean=-0.000000 synthetic_mean=0.258459 abs_mean_diff=0.258459
+2026-06-19 19:23:18 | INFO |   fnlwgt | importance=0.175231 real_mean=-0.000000 synthetic_mean=1.448010 abs_mean_diff=1.448010
+2026-06-19 19:23:18 | INFO |   education-num | importance=0.118802 real_mean=-0.000000 synthetic_mean=0.545910 abs_mean_diff=0.545910
+2026-06-19 19:23:18 | INFO |   age | importance=0.057814 real_mean=0.000000 synthetic_mean=0.389346 abs_mean_diff=0.389346
+2026-06-19 19:23:18 | INFO |   relationship=Wife | importance=0.045564 real_mean=0.049294 synthetic_mean=0.658899 abs_mean_diff=0.609605
+2026-06-19 19:23:18 | INFO |   hours-per-week | importance=0.034964 real_mean=0.000000 synthetic_mean=-0.028987 abs_mean_diff=0.028987
+2026-06-19 19:23:18 | INFO |   marital-status=Married-civ-spouse | importance=0.018831 real_mean=0.461456 synthetic_mean=0.857110 abs_mean_diff=0.395654
+2026-06-19 19:23:18 | INFO |   relationship=Not-in-family | importance=0.010390 real_mean=0.253455 synthetic_mean=0.005183 abs_mean_diff=0.248272
+2026-06-19 19:23:18 | INFO |   education=Masters | importance=0.009544 real_mean=0.052710 synthetic_mean=0.346668 abs_mean_diff=0.293957
+2026-06-19 19:23:18 | INFO |   education=HS-grad | importance=0.008692 real_mean=0.320716 synthetic_mean=0.058008 abs_mean_diff=0.262707
+2026-06-19 19:23:18 | INFO |   marital-status=Never-married | importance=0.008626 real_mean=0.328279 synthetic_mean=0.054860 abs_mean_diff=0.273418
+2026-06-19 19:23:18 | INFO |   relationship=Husband | importance=0.006306 real_mean=0.405329 synthetic_mean=0.327280 abs_mean_diff=0.078048
+2026-06-19 19:23:18 | INFO |   marital-status=Divorced | importance=0.005032 real_mean=0.135135 synthetic_mean=0.003071 abs_mean_diff=0.132064
+2026-06-19 19:23:18 | INFO |   relationship=Own-child | importance=0.004387 real_mean=0.156787 synthetic_mean=0.003033 abs_mean_diff=0.153755
+2026-06-19 19:23:18 | INFO |   occupation=Exec-managerial | importance=0.003811 real_mean=0.123196 synthetic_mean=0.406135 abs_mean_diff=0.282939
+2026-06-19 19:23:18 | INFO |   occupation=Adm-clerical | importance=0.002714 real_mean=0.114519 synthetic_mean=0.256027 abs_mean_diff=0.141508
+2026-06-19 19:23:18 | INFO |   relationship=Unmarried | importance=0.002563 real_mean=0.104269 synthetic_mean=0.004223 abs_mean_diff=0.100046
+2026-06-19 19:23:18 | INFO |   education=Bachelors | importance=0.001539 real_mean=0.166040 synthetic_mean=0.174524 abs_mean_diff=0.008484
+2026-06-19 19:23:18 | INFO |   native-country=United-States | importance=0.001307 real_mean=0.895577 synthetic_mean=0.975584 abs_mean_diff=0.080006
+2026-06-19 19:23:20 | INFO | Efficacy gan_checkpoint_epoch_50 seed=123 real_auc=0.9005 synthetic_auc=0.6049 ratio=0.6717
+2026-06-19 19:23:20 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_checkpoint_epoch_60_123.csv
+2026-06-19 19:23:20 | INFO | Top category frequency mismatches for gan_checkpoint_epoch_60 seed=123
+2026-06-19 19:23:20 | INFO |   sex=Male real=0.668689 synthetic=0.348395 abs_diff=0.320293
+2026-06-19 19:23:20 | INFO |   sex=Female real=0.331311 synthetic=0.651605 abs_diff=0.320293
+2026-06-19 19:23:20 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.049716 abs_diff=0.278563
+2026-06-19 19:23:20 | INFO |   education=HS-grad real=0.320716 synthetic=0.567414 abs_diff=0.246698
+2026-06-19 19:23:20 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.705083 abs_diff=0.243627
+2026-06-19 19:23:20 | INFO |   income=>50K real=0.240825 synthetic=0.017621 abs_diff=0.223203
+2026-06-19 19:23:20 | INFO |   income=<=50K real=0.759175 synthetic=0.982379 abs_diff=0.223203
+2026-06-19 19:23:20 | INFO |   occupation=Protective-serv real=0.020232 synthetic=0.230766 abs_diff=0.210534
+2026-06-19 19:23:20 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.259866 abs_diff=0.155597
+2026-06-19 19:23:20 | INFO |   education=7th-8th real=0.019579 synthetic=0.167921 abs_diff=0.148342
+2026-06-19 19:23:20 | INFO |   education=Bachelors real=0.166040 synthetic=0.019618 abs_diff=0.146422
+2026-06-19 19:23:20 | INFO |   relationship=Own-child real=0.156787 synthetic=0.032978 abs_diff=0.123810
+2026-06-19 19:23:20 | INFO |   race=White real=0.853501 synthetic=0.971860 abs_diff=0.118358
+2026-06-19 19:23:20 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.136978 abs_diff=0.116477
+2026-06-19 19:23:20 | INFO |   education=Some-college real=0.224816 synthetic=0.108953 abs_diff=0.115863
+2026-06-19 19:23:20 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.036202 abs_diff=0.091715
+2026-06-19 19:23:20 | INFO |   native-country=United-States real=0.895577 synthetic=0.979845 abs_diff=0.084268
+2026-06-19 19:23:20 | INFO |   marital-status=Widowed real=0.030866 synthetic=0.112638 abs_diff=0.081772
+2026-06-19 19:23:20 | INFO |   race=Black real=0.096706 synthetic=0.018236 abs_diff=0.078471
+2026-06-19 19:23:20 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.056319 abs_diff=0.069679
+2026-06-19 19:23:20 | INFO | Decoded synthetic validation passed for gan_checkpoint_epoch_60 seed=123
+2026-06-19 19:23:20 | INFO | Normalized evaluation rows for gan_checkpoint_epoch_60 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:23:20 | INFO | Evaluation sanity check for gan_checkpoint_epoch_60 seed=123
+2026-06-19 19:23:20 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:23:20 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:23:20 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:23:20 | INFO | Number of evaluation columns: 115
+2026-06-19 19:23:21 | INFO | Real zero-variance columns for gan_checkpoint_epoch_60 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:21 | INFO | Synthetic zero-variance columns for gan_checkpoint_epoch_60 seed=123: ['workclass=Never-worked', 'education=Unknown', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=China', 'native-country=Honduras', 'native-country=Ireland', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Hungary', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:21 | INFO | Columns zero-variance only in synthetic for gan_checkpoint_epoch_60 seed=123: ['workclass=Never-worked', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=China', 'native-country=Honduras', 'native-country=Ireland', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Hungary', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:23:21 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_checkpoint_epoch_60_123.csv
+2026-06-19 19:23:21 | INFO | Detection gan_checkpoint_epoch_60 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:23:22 | INFO | Detection gan_checkpoint_epoch_60 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:23:22 | INFO | Detection gan_checkpoint_epoch_60 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:23:23 | INFO | Detection gan_checkpoint_epoch_60 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:23:23 | INFO | Detection gan_checkpoint_epoch_60 seed=123 average AUC=1.0000
+2026-06-19 19:23:23 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_checkpoint_epoch_60_123.csv
+2026-06-19 19:23:23 | INFO | Top 20 detection features for gan_checkpoint_epoch_60 seed=123
+2026-06-19 19:23:23 | INFO |   capital-gain | importance=0.279283 real_mean=-0.000000 synthetic_mean=-0.262354 abs_mean_diff=0.262354
+2026-06-19 19:23:23 | INFO |   capital-loss | importance=0.172120 real_mean=-0.000000 synthetic_mean=-0.251376 abs_mean_diff=0.251376
+2026-06-19 19:23:23 | INFO |   hours-per-week | importance=0.139633 real_mean=0.000000 synthetic_mean=0.086050 abs_mean_diff=0.086050
+2026-06-19 19:23:23 | INFO |   fnlwgt | importance=0.119870 real_mean=-0.000000 synthetic_mean=-0.864735 abs_mean_diff=0.864735
+2026-06-19 19:23:23 | INFO |   age | importance=0.095637 real_mean=0.000000 synthetic_mean=0.588806 abs_mean_diff=0.588806
+2026-06-19 19:23:23 | INFO |   education-num | importance=0.067507 real_mean=-0.000000 synthetic_mean=-0.116267 abs_mean_diff=0.116267
+2026-06-19 19:23:23 | INFO |   income=>50K | importance=0.015076 real_mean=0.240825 synthetic_mean=0.017621 abs_mean_diff=0.223203
+2026-06-19 19:23:23 | INFO |   sex=Female | importance=0.012511 real_mean=0.331311 synthetic_mean=0.651605 abs_mean_diff=0.320293
+2026-06-19 19:23:23 | INFO |   marital-status=Never-married | importance=0.011995 real_mean=0.328279 synthetic_mean=0.049716 abs_mean_diff=0.278563
+2026-06-19 19:23:23 | INFO |   income=<=50K | importance=0.010295 real_mean=0.759175 synthetic_mean=0.982379 abs_mean_diff=0.223203
+2026-06-19 19:23:23 | INFO |   marital-status=Married-civ-spouse | importance=0.010176 real_mean=0.461456 synthetic_mean=0.705083 abs_mean_diff=0.243627
+2026-06-19 19:23:23 | INFO |   sex=Male | importance=0.009208 real_mean=0.668689 synthetic_mean=0.348395 abs_mean_diff=0.320293
+2026-06-19 19:23:23 | INFO |   occupation=Protective-serv | importance=0.008403 real_mean=0.020232 synthetic_mean=0.230766 abs_mean_diff=0.210534
+2026-06-19 19:23:23 | INFO |   education=7th-8th | importance=0.005968 real_mean=0.019579 synthetic_mean=0.167921 abs_mean_diff=0.148342
+2026-06-19 19:23:23 | INFO |   education=HS-grad | importance=0.004971 real_mean=0.320716 synthetic_mean=0.567414 abs_mean_diff=0.246698
+2026-06-19 19:23:23 | INFO |   relationship=Husband | importance=0.004602 real_mean=0.405329 synthetic_mean=0.459690 abs_mean_diff=0.054361
+2026-06-19 19:23:23 | INFO |   education=Bachelors | importance=0.003980 real_mean=0.166040 synthetic_mean=0.019618 abs_mean_diff=0.146422
+2026-06-19 19:23:23 | INFO |   relationship=Unmarried | importance=0.003114 real_mean=0.104269 synthetic_mean=0.259866 abs_mean_diff=0.155597
+2026-06-19 19:23:23 | INFO |   race=White | importance=0.003064 real_mean=0.853501 synthetic_mean=0.971860 abs_mean_diff=0.118358
+2026-06-19 19:23:23 | INFO |   marital-status=Widowed | importance=0.002004 real_mean=0.030866 synthetic_mean=0.112638 abs_mean_diff=0.081772
+2026-06-19 19:23:25 | INFO | Efficacy gan_checkpoint_epoch_60 seed=123 real_auc=0.9005 synthetic_auc=0.5672 ratio=0.6299
+2026-06-19 19:23:25 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_checkpoint_epoch_70_123.csv
+2026-06-19 19:23:25 | INFO | Top category frequency mismatches for gan_checkpoint_epoch_70 seed=123
+2026-06-19 19:23:25 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.850929 abs_diff=0.597474
+2026-06-19 19:23:25 | INFO |   occupation=Exec-managerial real=0.123196 synthetic=0.717790 abs_diff=0.594595
+2026-06-19 19:23:25 | INFO |   relationship=Husband real=0.405329 synthetic=0.006642 abs_diff=0.398687
+2026-06-19 19:23:25 | INFO |   education=Some-college real=0.224816 synthetic=0.615134 abs_diff=0.390318
+2026-06-19 19:23:25 | INFO |   education=HS-grad real=0.320716 synthetic=0.051866 abs_diff=0.268850
+2026-06-19 19:23:25 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.065034 abs_diff=0.263245
+2026-06-19 19:23:25 | INFO |   income=<=50K real=0.759175 synthetic=0.607763 abs_diff=0.151413
+2026-06-19 19:23:25 | INFO |   income=>50K real=0.240825 synthetic=0.392237 abs_diff=0.151413
+2026-06-19 19:23:25 | INFO |   relationship=Own-child real=0.156787 synthetic=0.018811 abs_diff=0.137976
+2026-06-19 19:23:25 | INFO |   workclass=Private real=0.696176 synthetic=0.831235 abs_diff=0.135058
+2026-06-19 19:23:25 | INFO |   native-country=United-States real=0.895577 synthetic=0.776413 abs_diff=0.119165
+2026-06-19 19:23:25 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.250230 abs_diff=0.115095
+2026-06-19 19:23:25 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.013130 abs_diff=0.112869
+2026-06-19 19:23:25 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.572366 abs_diff=0.110911
+2026-06-19 19:23:25 | INFO |   occupation=Other-service real=0.102887 synthetic=0.020923 abs_diff=0.081964
+2026-06-19 19:23:25 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.034705 abs_diff=0.079814
+2026-06-19 19:23:25 | INFO |   native-country=Jamaica real=0.002380 synthetic=0.082156 abs_diff=0.079776
+2026-06-19 19:23:25 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.051751 abs_diff=0.076167
+2026-06-19 19:23:25 | INFO |   occupation=Machine-op-inspct real=0.061847 synthetic=0.008676 abs_diff=0.053171
+2026-06-19 19:23:25 | INFO |   occupation=Unknown real=0.057548 synthetic=0.005912 abs_diff=0.051635
+2026-06-19 19:23:25 | INFO | Decoded synthetic validation passed for gan_checkpoint_epoch_70 seed=123
+2026-06-19 19:23:25 | INFO | Normalized evaluation rows for gan_checkpoint_epoch_70 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:23:25 | INFO | Evaluation sanity check for gan_checkpoint_epoch_70 seed=123
+2026-06-19 19:23:25 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:23:25 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:23:25 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:23:25 | INFO | Number of evaluation columns: 115
+2026-06-19 19:23:25 | INFO | Real zero-variance columns for gan_checkpoint_epoch_70 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:25 | INFO | Synthetic zero-variance columns for gan_checkpoint_epoch_70 seed=123: ['education=Unknown', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:25 | INFO | Columns zero-variance only in synthetic for gan_checkpoint_epoch_70 seed=123: ['occupation=Armed-Forces']
+2026-06-19 19:23:25 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_checkpoint_epoch_70_123.csv
+2026-06-19 19:23:26 | INFO | Detection gan_checkpoint_epoch_70 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:23:27 | INFO | Detection gan_checkpoint_epoch_70 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:23:27 | INFO | Detection gan_checkpoint_epoch_70 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:23:28 | INFO | Detection gan_checkpoint_epoch_70 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:23:28 | INFO | Detection gan_checkpoint_epoch_70 seed=123 average AUC=1.0000
+2026-06-19 19:23:29 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_checkpoint_epoch_70_123.csv
+2026-06-19 19:23:29 | INFO | Top 20 detection features for gan_checkpoint_epoch_70 seed=123
+2026-06-19 19:23:29 | INFO |   capital-gain | importance=0.240793 real_mean=-0.000000 synthetic_mean=-0.030588 abs_mean_diff=0.030588
+2026-06-19 19:23:29 | INFO |   hours-per-week | importance=0.169684 real_mean=0.000000 synthetic_mean=2.011536 abs_mean_diff=2.011536
+2026-06-19 19:23:29 | INFO |   capital-loss | importance=0.154563 real_mean=-0.000000 synthetic_mean=-0.268569 abs_mean_diff=0.268569
+2026-06-19 19:23:29 | INFO |   fnlwgt | importance=0.087202 real_mean=-0.000000 synthetic_mean=0.362319 abs_mean_diff=0.362319
+2026-06-19 19:23:29 | INFO |   education-num | importance=0.084770 real_mean=-0.000000 synthetic_mean=-0.362593 abs_mean_diff=0.362593
+2026-06-19 19:23:29 | INFO |   age | importance=0.067740 real_mean=0.000000 synthetic_mean=0.246593 abs_mean_diff=0.246593
+2026-06-19 19:23:29 | INFO |   relationship=Not-in-family | importance=0.041343 real_mean=0.253455 synthetic_mean=0.850929 abs_mean_diff=0.597474
+2026-06-19 19:23:29 | INFO |   relationship=Husband | importance=0.037504 real_mean=0.405329 synthetic_mean=0.006642 abs_mean_diff=0.398687
+2026-06-19 19:23:29 | INFO |   occupation=Exec-managerial | importance=0.034588 real_mean=0.123196 synthetic_mean=0.717790 abs_mean_diff=0.594595
+2026-06-19 19:23:29 | INFO |   education=HS-grad | importance=0.015361 real_mean=0.320716 synthetic_mean=0.051866 abs_mean_diff=0.268850
+2026-06-19 19:23:29 | INFO |   education=Some-college | importance=0.014715 real_mean=0.224816 synthetic_mean=0.615134 abs_mean_diff=0.390318
+2026-06-19 19:23:29 | INFO |   marital-status=Never-married | importance=0.007743 real_mean=0.328279 synthetic_mean=0.065034 abs_mean_diff=0.263245
+2026-06-19 19:23:29 | INFO |   relationship=Unmarried | importance=0.003356 real_mean=0.104269 synthetic_mean=0.114327 abs_mean_diff=0.010058
+2026-06-19 19:23:29 | INFO |   native-country=Jamaica | importance=0.003281 real_mean=0.002380 synthetic_mean=0.082156 abs_mean_diff=0.079776
+2026-06-19 19:23:29 | INFO |   relationship=Own-child | importance=0.003228 real_mean=0.156787 synthetic_mean=0.018811 abs_mean_diff=0.137976
+2026-06-19 19:23:29 | INFO |   occupation=Craft-repair | importance=0.003158 real_mean=0.125998 synthetic_mean=0.013130 abs_mean_diff=0.112869
+2026-06-19 19:23:29 | INFO |   native-country=United-States | importance=0.003095 real_mean=0.895577 synthetic_mean=0.776413 abs_mean_diff=0.119165
+2026-06-19 19:23:29 | INFO |   marital-status=Married-civ-spouse | importance=0.002440 real_mean=0.461456 synthetic_mean=0.572366 abs_mean_diff=0.110911
+2026-06-19 19:23:29 | INFO |   income=<=50K | importance=0.002302 real_mean=0.759175 synthetic_mean=0.607763 abs_mean_diff=0.151413
+2026-06-19 19:23:29 | INFO |   education=Masters | importance=0.001769 real_mean=0.052710 synthetic_mean=0.004760 abs_mean_diff=0.047950
+2026-06-19 19:23:30 | INFO | Efficacy gan_checkpoint_epoch_70 seed=123 real_auc=0.9005 synthetic_auc=0.5554 ratio=0.6168
+2026-06-19 19:23:31 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_checkpoint_epoch_80_123.csv
+2026-06-19 19:23:31 | INFO | Top category frequency mismatches for gan_checkpoint_epoch_80 seed=123
+2026-06-19 19:23:31 | INFO |   education=Some-college real=0.224816 synthetic=0.827779 abs_diff=0.602964
+2026-06-19 19:23:31 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.506603 abs_diff=0.253148
+2026-06-19 19:23:31 | INFO |   native-country=United-States real=0.895577 synthetic=0.643159 abs_diff=0.252419
+2026-06-19 19:23:31 | INFO |   education=HS-grad real=0.320716 synthetic=0.078547 abs_diff=0.242168
+2026-06-19 19:23:31 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.361986 abs_diff=0.226850
+2026-06-19 19:23:31 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.118397 abs_diff=0.209882
+2026-06-19 19:23:31 | INFO |   native-country=India real=0.002879 synthetic=0.207233 abs_diff=0.204354
+2026-06-19 19:23:31 | INFO |   education=Bachelors real=0.166040 synthetic=0.021844 abs_diff=0.144195
+2026-06-19 19:23:31 | INFO |   sex=Male real=0.668689 synthetic=0.794610 abs_diff=0.125921
+2026-06-19 19:23:31 | INFO |   sex=Female real=0.331311 synthetic=0.205390 abs_diff=0.125921
+2026-06-19 19:23:31 | INFO |   relationship=Own-child real=0.156787 synthetic=0.033131 abs_diff=0.123656
+2026-06-19 19:23:31 | INFO |   occupation=Handlers-cleaners real=0.041999 synthetic=0.163352 abs_diff=0.121353
+2026-06-19 19:23:31 | INFO |   occupation=Tech-support real=0.028217 synthetic=0.122543 abs_diff=0.094326
+2026-06-19 19:23:31 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.014819 abs_diff=0.089450
+2026-06-19 19:23:31 | INFO |   occupation=Exec-managerial real=0.123196 synthetic=0.039581 abs_diff=0.083615
+2026-06-19 19:23:31 | INFO |   race=Black real=0.096706 synthetic=0.028601 abs_diff=0.068105
+2026-06-19 19:23:31 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.047720 abs_diff=0.066800
+2026-06-19 19:23:31 | INFO |   race=White real=0.853501 synthetic=0.913621 abs_diff=0.060120
+2026-06-19 19:23:31 | INFO |   income=>50K real=0.240825 synthetic=0.181204 abs_diff=0.059621
+2026-06-19 19:23:31 | INFO |   income=<=50K real=0.759175 synthetic=0.818796 abs_diff=0.059621
+2026-06-19 19:23:31 | INFO | Decoded synthetic validation passed for gan_checkpoint_epoch_80 seed=123
+2026-06-19 19:23:31 | INFO | Normalized evaluation rows for gan_checkpoint_epoch_80 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:23:31 | INFO | Evaluation sanity check for gan_checkpoint_epoch_80 seed=123
+2026-06-19 19:23:31 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:23:31 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:23:31 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:23:31 | INFO | Number of evaluation columns: 115
+2026-06-19 19:23:31 | INFO | Real zero-variance columns for gan_checkpoint_epoch_80 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:31 | INFO | Synthetic zero-variance columns for gan_checkpoint_epoch_80 seed=123: ['workclass=Never-worked', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Honduras', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:31 | INFO | Columns zero-variance only in synthetic for gan_checkpoint_epoch_80 seed=123: ['workclass=Never-worked', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'native-country=Honduras']
+2026-06-19 19:23:31 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_checkpoint_epoch_80_123.csv
+2026-06-19 19:23:32 | INFO | Detection gan_checkpoint_epoch_80 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:23:32 | INFO | Detection gan_checkpoint_epoch_80 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:23:33 | INFO | Detection gan_checkpoint_epoch_80 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:23:33 | INFO | Detection gan_checkpoint_epoch_80 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:23:33 | INFO | Detection gan_checkpoint_epoch_80 seed=123 average AUC=1.0000
+2026-06-19 19:23:34 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_checkpoint_epoch_80_123.csv
+2026-06-19 19:23:34 | INFO | Top 20 detection features for gan_checkpoint_epoch_80 seed=123
+2026-06-19 19:23:34 | INFO |   hours-per-week | importance=0.213562 real_mean=0.000000 synthetic_mean=1.156265 abs_mean_diff=1.156265
+2026-06-19 19:23:34 | INFO |   capital-gain | importance=0.192606 real_mean=-0.000000 synthetic_mean=-0.168530 abs_mean_diff=0.168530
+2026-06-19 19:23:34 | INFO |   capital-loss | importance=0.175415 real_mean=-0.000000 synthetic_mean=-0.168589 abs_mean_diff=0.168589
+2026-06-19 19:23:34 | INFO |   education-num | importance=0.091626 real_mean=-0.000000 synthetic_mean=0.050559 abs_mean_diff=0.050559
+2026-06-19 19:23:34 | INFO |   age | importance=0.087073 real_mean=0.000000 synthetic_mean=-0.419027 abs_mean_diff=0.419027
+2026-06-19 19:23:34 | INFO |   education=Some-college | importance=0.062057 real_mean=0.224816 synthetic_mean=0.827779 abs_mean_diff=0.602964
+2026-06-19 19:23:34 | INFO |   fnlwgt | importance=0.032747 real_mean=-0.000000 synthetic_mean=-0.030118 abs_mean_diff=0.030118
+2026-06-19 19:23:34 | INFO |   native-country=India | importance=0.016590 real_mean=0.002879 synthetic_mean=0.207233 abs_mean_diff=0.204354
+2026-06-19 19:23:34 | INFO |   relationship=Not-in-family | importance=0.016077 real_mean=0.253455 synthetic_mean=0.506603 abs_mean_diff=0.253148
+2026-06-19 19:23:34 | INFO |   marital-status=Divorced | importance=0.011377 real_mean=0.135135 synthetic_mean=0.361986 abs_mean_diff=0.226850
+2026-06-19 19:23:34 | INFO |   education=HS-grad | importance=0.010897 real_mean=0.320716 synthetic_mean=0.078547 abs_mean_diff=0.242168
+2026-06-19 19:23:34 | INFO |   native-country=United-States | importance=0.010438 real_mean=0.895577 synthetic_mean=0.643159 abs_mean_diff=0.252419
+2026-06-19 19:23:34 | INFO |   education=Bachelors | importance=0.009680 real_mean=0.166040 synthetic_mean=0.021844 abs_mean_diff=0.144195
+2026-06-19 19:23:34 | INFO |   relationship=Husband | importance=0.008529 real_mean=0.405329 synthetic_mean=0.403140 abs_mean_diff=0.002188
+2026-06-19 19:23:34 | INFO |   marital-status=Never-married | importance=0.007312 real_mean=0.328279 synthetic_mean=0.118397 abs_mean_diff=0.209882
+2026-06-19 19:23:34 | INFO |   marital-status=Married-civ-spouse | importance=0.006069 real_mean=0.461456 synthetic_mean=0.445485 abs_mean_diff=0.015970
+2026-06-19 19:23:34 | INFO |   income=<=50K | importance=0.005369 real_mean=0.759175 synthetic_mean=0.818796 abs_mean_diff=0.059621
+2026-06-19 19:23:34 | INFO |   income=>50K | importance=0.003841 real_mean=0.240825 synthetic_mean=0.181204 abs_mean_diff=0.059621
+2026-06-19 19:23:34 | INFO |   relationship=Own-child | importance=0.003719 real_mean=0.156787 synthetic_mean=0.033131 abs_mean_diff=0.123656
+2026-06-19 19:23:34 | INFO |   occupation=Handlers-cleaners | importance=0.003510 real_mean=0.041999 synthetic_mean=0.163352 abs_mean_diff=0.121353
+2026-06-19 19:23:36 | INFO | Efficacy gan_checkpoint_epoch_80 seed=123 real_auc=0.9005 synthetic_auc=0.6956 ratio=0.7724
+2026-06-19 19:23:36 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_checkpoint_epoch_90_123.csv
+2026-06-19 19:23:36 | INFO | Top category frequency mismatches for gan_checkpoint_epoch_90 seed=123
+2026-06-19 19:23:36 | INFO |   race=White real=0.853501 synthetic=0.360450 abs_diff=0.493051
+2026-06-19 19:23:36 | INFO |   race=Black real=0.096706 synthetic=0.462147 abs_diff=0.365441
+2026-06-19 19:23:36 | INFO |   native-country=Unknown real=0.017928 synthetic=0.305782 abs_diff=0.287853
+2026-06-19 19:23:36 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.412201 abs_diff=0.277065
+2026-06-19 19:23:36 | INFO |   occupation=Protective-serv real=0.020232 synthetic=0.283630 abs_diff=0.263398
+2026-06-19 19:23:36 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.364903 abs_diff=0.260634
+2026-06-19 19:23:36 | INFO |   native-country=United-States real=0.895577 synthetic=0.650722 abs_diff=0.244856
+2026-06-19 19:23:36 | INFO |   education=Some-college real=0.224816 synthetic=0.464949 abs_diff=0.240134
+2026-06-19 19:23:36 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.124309 abs_diff=0.203970
+2026-06-19 19:23:36 | INFO |   occupation=Other-service real=0.102887 synthetic=0.301904 abs_diff=0.199017
+2026-06-19 19:23:36 | INFO |   education=HS-grad real=0.320716 synthetic=0.494817 abs_diff=0.174102
+2026-06-19 19:23:36 | INFO |   education=Bachelors real=0.166040 synthetic=0.006334 abs_diff=0.159705
+2026-06-19 19:23:36 | INFO |   income=<=50K real=0.759175 synthetic=0.603501 abs_diff=0.155674
+2026-06-19 19:23:36 | INFO |   income=>50K real=0.240825 synthetic=0.396499 abs_diff=0.155674
+2026-06-19 19:23:36 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.123695 abs_diff=0.129760
+2026-06-19 19:23:36 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.005951 abs_diff=0.121967
+2026-06-19 19:23:36 | INFO |   race=Amer-Indian-Eskimo real=0.009828 synthetic=0.124616 abs_diff=0.114788
+2026-06-19 19:23:36 | INFO |   sex=Male real=0.668689 synthetic=0.560312 abs_diff=0.108377
+2026-06-19 19:23:36 | INFO |   sex=Female real=0.331311 synthetic=0.439688 abs_diff=0.108377
+2026-06-19 19:23:36 | INFO |   relationship=Own-child real=0.156787 synthetic=0.050292 abs_diff=0.106496
+2026-06-19 19:23:36 | INFO | Decoded synthetic validation passed for gan_checkpoint_epoch_90 seed=123
+2026-06-19 19:23:36 | INFO | Normalized evaluation rows for gan_checkpoint_epoch_90 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:23:36 | INFO | Evaluation sanity check for gan_checkpoint_epoch_90 seed=123
+2026-06-19 19:23:36 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:23:36 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:23:36 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:23:36 | INFO | Number of evaluation columns: 115
+2026-06-19 19:23:36 | INFO | Real zero-variance columns for gan_checkpoint_epoch_90 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:36 | INFO | Synthetic zero-variance columns for gan_checkpoint_epoch_90 seed=123: ['workclass=Never-worked', 'education=Unknown', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Honduras', 'native-country=Laos', 'native-country=Hungary', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:36 | INFO | Columns zero-variance only in synthetic for gan_checkpoint_epoch_90 seed=123: ['workclass=Never-worked', 'occupation=Armed-Forces', 'native-country=Honduras', 'native-country=Laos', 'native-country=Hungary', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:23:36 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_checkpoint_epoch_90_123.csv
+2026-06-19 19:23:37 | INFO | Detection gan_checkpoint_epoch_90 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:23:38 | INFO | Detection gan_checkpoint_epoch_90 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:23:38 | INFO | Detection gan_checkpoint_epoch_90 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:23:39 | INFO | Detection gan_checkpoint_epoch_90 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:23:39 | INFO | Detection gan_checkpoint_epoch_90 seed=123 average AUC=1.0000
+2026-06-19 19:23:40 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_checkpoint_epoch_90_123.csv
+2026-06-19 19:23:40 | INFO | Top 20 detection features for gan_checkpoint_epoch_90 seed=123
+2026-06-19 19:23:40 | INFO |   capital-gain | importance=0.205903 real_mean=-0.000000 synthetic_mean=-0.047288 abs_mean_diff=0.047288
+2026-06-19 19:23:40 | INFO |   capital-loss | importance=0.185925 real_mean=-0.000000 synthetic_mean=-0.272139 abs_mean_diff=0.272139
+2026-06-19 19:23:40 | INFO |   fnlwgt | importance=0.150503 real_mean=-0.000000 synthetic_mean=0.610163 abs_mean_diff=0.610163
+2026-06-19 19:23:40 | INFO |   education-num | importance=0.094737 real_mean=-0.000000 synthetic_mean=-0.306572 abs_mean_diff=0.306572
+2026-06-19 19:23:40 | INFO |   hours-per-week | importance=0.062353 real_mean=0.000000 synthetic_mean=0.286880 abs_mean_diff=0.286880
+2026-06-19 19:23:40 | INFO |   age | importance=0.049041 real_mean=0.000000 synthetic_mean=0.477669 abs_mean_diff=0.477669
+2026-06-19 19:23:40 | INFO |   race=White | importance=0.042602 real_mean=0.853501 synthetic_mean=0.360450 abs_mean_diff=0.493051
+2026-06-19 19:23:40 | INFO |   race=Black | importance=0.028607 real_mean=0.096706 synthetic_mean=0.462147 abs_mean_diff=0.365441
+2026-06-19 19:23:40 | INFO |   native-country=Unknown | importance=0.024788 real_mean=0.017928 synthetic_mean=0.305782 abs_mean_diff=0.287853
+2026-06-19 19:23:40 | INFO |   marital-status=Divorced | importance=0.017818 real_mean=0.135135 synthetic_mean=0.412201 abs_mean_diff=0.277065
+2026-06-19 19:23:40 | INFO |   occupation=Protective-serv | importance=0.016356 real_mean=0.020232 synthetic_mean=0.283630 abs_mean_diff=0.263398
+2026-06-19 19:23:40 | INFO |   relationship=Unmarried | importance=0.014529 real_mean=0.104269 synthetic_mean=0.364903 abs_mean_diff=0.260634
+2026-06-19 19:23:40 | INFO |   education=Some-college | importance=0.012516 real_mean=0.224816 synthetic_mean=0.464949 abs_mean_diff=0.240134
+2026-06-19 19:23:40 | INFO |   education=HS-grad | importance=0.009971 real_mean=0.320716 synthetic_mean=0.494817 abs_mean_diff=0.174102
+2026-06-19 19:23:40 | INFO |   native-country=United-States | importance=0.007553 real_mean=0.895577 synthetic_mean=0.650722 abs_mean_diff=0.244856
+2026-06-19 19:23:40 | INFO |   marital-status=Married-civ-spouse | importance=0.007306 real_mean=0.461456 synthetic_mean=0.423641 abs_mean_diff=0.037815
+2026-06-19 19:23:40 | INFO |   relationship=Husband | importance=0.007132 real_mean=0.405329 synthetic_mean=0.362408 abs_mean_diff=0.042921
+2026-06-19 19:23:40 | INFO |   income=<=50K | importance=0.006506 real_mean=0.759175 synthetic_mean=0.603501 abs_mean_diff=0.155674
+2026-06-19 19:23:40 | INFO |   education=Bachelors | importance=0.006333 real_mean=0.166040 synthetic_mean=0.006334 abs_mean_diff=0.159705
+2026-06-19 19:23:40 | INFO |   occupation=Other-service | importance=0.006261 real_mean=0.102887 synthetic_mean=0.301904 abs_mean_diff=0.199017
+2026-06-19 19:23:41 | INFO | Efficacy gan_checkpoint_epoch_90 seed=123 real_auc=0.9005 synthetic_auc=0.7788 ratio=0.8649
+2026-06-19 19:23:41 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_checkpoint_epoch_100_123.csv
+2026-06-19 19:23:41 | INFO | Top category frequency mismatches for gan_checkpoint_epoch_100 seed=123
+2026-06-19 19:23:41 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.377419 abs_diff=0.251420
+2026-06-19 19:23:41 | INFO |   sex=Female real=0.331311 synthetic=0.108070 abs_diff=0.223242
+2026-06-19 19:23:41 | INFO |   sex=Male real=0.668689 synthetic=0.891930 abs_diff=0.223242
+2026-06-19 19:23:41 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.549601 abs_diff=0.221322
+2026-06-19 19:23:41 | INFO |   workclass=Private real=0.696176 synthetic=0.888398 abs_diff=0.192222
+2026-06-19 19:23:41 | INFO |   education=Some-college real=0.224816 synthetic=0.043765 abs_diff=0.181050
+2026-06-19 19:23:41 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.290694 abs_diff=0.162776
+2026-06-19 19:23:41 | INFO |   education=HS-grad real=0.320716 synthetic=0.450438 abs_diff=0.129722
+2026-06-19 19:23:41 | INFO |   education=Assoc-voc real=0.041884 synthetic=0.156327 abs_diff=0.114443
+2026-06-19 19:23:41 | INFO |   education=Bachelors real=0.166040 synthetic=0.279676 abs_diff=0.113636
+2026-06-19 19:23:41 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.029292 abs_diff=0.105843
+2026-06-19 19:23:41 | INFO |   relationship=Own-child real=0.156787 synthetic=0.260557 abs_diff=0.103770
+2026-06-19 19:23:41 | INFO |   occupation=Exec-managerial real=0.123196 synthetic=0.028524 abs_diff=0.094671
+2026-06-19 19:23:41 | INFO |   income=<=50K real=0.759175 synthetic=0.665003 abs_diff=0.094172
+2026-06-19 19:23:41 | INFO |   income=>50K real=0.240825 synthetic=0.334997 abs_diff=0.094172
+2026-06-19 19:23:41 | INFO |   race=White real=0.853501 synthetic=0.947635 abs_diff=0.094134
+2026-06-19 19:23:41 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.371698 abs_diff=0.089757
+2026-06-19 19:23:41 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.025107 abs_diff=0.089412
+2026-06-19 19:23:41 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.342061 abs_diff=0.088606
+2026-06-19 19:23:41 | INFO |   relationship=Husband real=0.405329 synthetic=0.330582 abs_diff=0.074747
+2026-06-19 19:23:41 | INFO | Decoded synthetic validation passed for gan_checkpoint_epoch_100 seed=123
+2026-06-19 19:23:42 | INFO | Normalized evaluation rows for gan_checkpoint_epoch_100 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:23:42 | INFO | Evaluation sanity check for gan_checkpoint_epoch_100 seed=123
+2026-06-19 19:23:42 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:23:42 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:23:42 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:23:42 | INFO | Number of evaluation columns: 115
+2026-06-19 19:23:42 | INFO | Real zero-variance columns for gan_checkpoint_epoch_100 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:42 | INFO | Synthetic zero-variance columns for gan_checkpoint_epoch_100 seed=123: ['workclass=Never-worked', 'education=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Honduras', 'native-country=Laos', 'native-country=Yugoslavia', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:42 | INFO | Columns zero-variance only in synthetic for gan_checkpoint_epoch_100 seed=123: ['workclass=Never-worked', 'occupation=Armed-Forces', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Honduras', 'native-country=Laos', 'native-country=Yugoslavia']
+2026-06-19 19:23:42 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_checkpoint_epoch_100_123.csv
+2026-06-19 19:23:42 | INFO | Detection gan_checkpoint_epoch_100 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:23:43 | INFO | Detection gan_checkpoint_epoch_100 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:23:44 | INFO | Detection gan_checkpoint_epoch_100 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:23:45 | INFO | Detection gan_checkpoint_epoch_100 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:23:45 | INFO | Detection gan_checkpoint_epoch_100 seed=123 average AUC=1.0000
+2026-06-19 19:23:46 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_checkpoint_epoch_100_123.csv
+2026-06-19 19:23:46 | INFO | Top 20 detection features for gan_checkpoint_epoch_100 seed=123
+2026-06-19 19:23:46 | INFO |   capital-loss | importance=0.229497 real_mean=-0.000000 synthetic_mean=-0.175412 abs_mean_diff=0.175412
+2026-06-19 19:23:46 | INFO |   capital-gain | importance=0.188914 real_mean=-0.000000 synthetic_mean=-0.136006 abs_mean_diff=0.136006
+2026-06-19 19:23:46 | INFO |   fnlwgt | importance=0.188727 real_mean=-0.000000 synthetic_mean=1.250836 abs_mean_diff=1.250836
+2026-06-19 19:23:46 | INFO |   hours-per-week | importance=0.099889 real_mean=0.000000 synthetic_mean=-0.024314 abs_mean_diff=0.024314
+2026-06-19 19:23:46 | INFO |   education-num | importance=0.071780 real_mean=-0.000000 synthetic_mean=0.109015 abs_mean_diff=0.109015
+2026-06-19 19:23:46 | INFO |   age | importance=0.023390 real_mean=0.000000 synthetic_mean=-0.247329 abs_mean_diff=0.247329
+2026-06-19 19:23:46 | INFO |   occupation=Craft-repair | importance=0.017438 real_mean=0.125998 synthetic_mean=0.377419 abs_mean_diff=0.251420
+2026-06-19 19:23:46 | INFO |   income=>50K | importance=0.013035 real_mean=0.240825 synthetic_mean=0.334997 abs_mean_diff=0.094172
+2026-06-19 19:23:46 | INFO |   sex=Male | importance=0.012878 real_mean=0.668689 synthetic_mean=0.891930 abs_mean_diff=0.223242
+2026-06-19 19:23:46 | INFO |   occupation=Prof-specialty | importance=0.012693 real_mean=0.127918 synthetic_mean=0.290694 abs_mean_diff=0.162776
+2026-06-19 19:23:46 | INFO |   education=HS-grad | importance=0.012126 real_mean=0.320716 synthetic_mean=0.450438 abs_mean_diff=0.129722
+2026-06-19 19:23:46 | INFO |   sex=Female | importance=0.011535 real_mean=0.331311 synthetic_mean=0.108070 abs_mean_diff=0.223242
+2026-06-19 19:23:46 | INFO |   education=Some-college | importance=0.010880 real_mean=0.224816 synthetic_mean=0.043765 abs_mean_diff=0.181050
+2026-06-19 19:23:46 | INFO |   marital-status=Married-civ-spouse | importance=0.010399 real_mean=0.461456 synthetic_mean=0.371698 abs_mean_diff=0.089757
+2026-06-19 19:23:46 | INFO |   relationship=Husband | importance=0.009999 real_mean=0.405329 synthetic_mean=0.330582 abs_mean_diff=0.074747
+2026-06-19 19:23:46 | INFO |   marital-status=Never-married | importance=0.009731 real_mean=0.328279 synthetic_mean=0.549601 abs_mean_diff=0.221322
+2026-06-19 19:23:46 | INFO |   income=<=50K | importance=0.009687 real_mean=0.759175 synthetic_mean=0.665003 abs_mean_diff=0.094172
+2026-06-19 19:23:46 | INFO |   education=Bachelors | importance=0.009113 real_mean=0.166040 synthetic_mean=0.279676 abs_mean_diff=0.113636
+2026-06-19 19:23:46 | INFO |   relationship=Not-in-family | importance=0.006404 real_mean=0.253455 synthetic_mean=0.342061 abs_mean_diff=0.088606
+2026-06-19 19:23:46 | INFO |   workclass=Private | importance=0.006069 real_mean=0.696176 synthetic_mean=0.888398 abs_mean_diff=0.192222
+2026-06-19 19:23:47 | INFO | Efficacy gan_checkpoint_epoch_100 seed=123 real_auc=0.9005 synthetic_auc=0.6655 ratio=0.7390
+2026-06-19 19:23:47 | INFO | All checkpoint detection AUC values are identical within 1.0e-04; selected checkpoint by highest efficacy.
+2026-06-19 19:23:47 | INFO | Checkpoint selection table for gan seed=123
+2026-06-19 19:23:47 | INFO |   epoch=90 detection=1.000000 efficacy=0.864880 real_auc=0.900518 synthetic_auc=0.778840 selected=True
+2026-06-19 19:23:47 | INFO |   epoch=80 detection=1.000000 efficacy=0.772389 real_auc=0.900518 synthetic_auc=0.695551 selected=False
+2026-06-19 19:23:47 | INFO |   epoch=100 detection=1.000000 efficacy=0.739019 real_auc=0.900518 synthetic_auc=0.665500 selected=False
+2026-06-19 19:23:47 | INFO |   epoch=50 detection=1.000000 efficacy=0.671725 real_auc=0.900518 synthetic_auc=0.604900 selected=False
+2026-06-19 19:23:47 | INFO |   epoch=60 detection=1.000000 efficacy=0.629904 real_auc=0.900518 synthetic_auc=0.567240 selected=False
+2026-06-19 19:23:47 | INFO |   epoch=70 detection=1.000000 efficacy=0.616771 real_auc=0.900518 synthetic_auc=0.555414 selected=False
+2026-06-19 19:23:47 | INFO |   epoch=40 detection=1.000000 efficacy=0.604665 real_auc=0.900518 synthetic_auc=0.544512 selected=False
+2026-06-19 19:23:47 | INFO |   epoch=10 detection=1.000000 efficacy=0.489129 real_auc=0.900518 synthetic_auc=0.440470 selected=False
+2026-06-19 19:23:47 | INFO |   epoch=20 detection=1.000000 efficacy=0.483688 real_auc=0.900518 synthetic_auc=0.435570 selected=False
+2026-06-19 19:23:47 | INFO |   epoch=30 detection=1.000000 efficacy=0.465597 real_auc=0.900518 synthetic_auc=0.419278 selected=False
+2026-06-19 19:23:47 | INFO | Selected best gan checkpoint for seed=123: epoch=90 detection_auc=1.0000 efficacy=0.8649
+2026-06-19 19:23:48 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_gan_123.csv
+2026-06-19 19:23:48 | INFO | Top category frequency mismatches for gan seed=123
+2026-06-19 19:23:48 | INFO |   race=White real=0.853501 synthetic=0.356227 abs_diff=0.497274
+2026-06-19 19:23:48 | INFO |   race=Black real=0.096706 synthetic=0.464527 abs_diff=0.367821
+2026-06-19 19:23:48 | INFO |   native-country=Unknown real=0.017928 synthetic=0.302710 abs_diff=0.284782
+2026-06-19 19:23:48 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.407862 abs_diff=0.272727
+2026-06-19 19:23:48 | INFO |   occupation=Protective-serv real=0.020232 synthetic=0.283976 abs_diff=0.263744
+2026-06-19 19:23:48 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.367245 abs_diff=0.262976
+2026-06-19 19:23:48 | INFO |   native-country=United-States real=0.895577 synthetic=0.650645 abs_diff=0.244932
+2026-06-19 19:23:48 | INFO |   education=Some-college real=0.224816 synthetic=0.469326 abs_diff=0.244510
+2026-06-19 19:23:48 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.127495 abs_diff=0.200783
+2026-06-19 19:23:48 | INFO |   occupation=Other-service real=0.102887 synthetic=0.297528 abs_diff=0.194641
+2026-06-19 19:23:48 | INFO |   education=HS-grad real=0.320716 synthetic=0.490709 abs_diff=0.169994
+2026-06-19 19:23:48 | INFO |   education=Bachelors real=0.166040 synthetic=0.007102 abs_diff=0.158937
+2026-06-19 19:23:48 | INFO |   income=<=50K real=0.759175 synthetic=0.601313 abs_diff=0.157862
+2026-06-19 19:23:48 | INFO |   income=>50K real=0.240825 synthetic=0.398687 abs_diff=0.157862
+2026-06-19 19:23:48 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.123119 abs_diff=0.130336
+2026-06-19 19:23:48 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.007294 abs_diff=0.120623
+2026-06-19 19:23:48 | INFO |   race=Amer-Indian-Eskimo real=0.009828 synthetic=0.126843 abs_diff=0.117015
+2026-06-19 19:23:48 | INFO |   sex=Male real=0.668689 synthetic=0.557778 abs_diff=0.110911
+2026-06-19 19:23:48 | INFO |   sex=Female real=0.331311 synthetic=0.442222 abs_diff=0.110911
+2026-06-19 19:23:48 | INFO |   relationship=Own-child real=0.156787 synthetic=0.049294 abs_diff=0.107494
+2026-06-19 19:23:48 | INFO | Decoded synthetic validation passed for gan seed=123
+2026-06-19 19:23:48 | INFO | Normalized evaluation rows for gan seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:23:48 | INFO | Evaluation sanity check for gan seed=123
+2026-06-19 19:23:48 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:23:48 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:23:48 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:23:48 | INFO | Number of evaluation columns: 115
+2026-06-19 19:23:48 | INFO | Real zero-variance columns for gan seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:48 | INFO | Synthetic zero-variance columns for gan seed=123: ['workclass=Without-pay', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Honduras', 'native-country=Laos', 'native-country=Thailand', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:48 | INFO | Columns zero-variance only in synthetic for gan seed=123: ['workclass=Without-pay', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Honduras', 'native-country=Laos', 'native-country=Thailand']
+2026-06-19 19:23:48 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_gan_123.csv
+2026-06-19 19:23:49 | INFO | Detection gan seed=123 fold=1 AUC=1.0000
+2026-06-19 19:23:49 | INFO | Detection gan seed=123 fold=2 AUC=1.0000
+2026-06-19 19:23:50 | INFO | Detection gan seed=123 fold=3 AUC=1.0000
+2026-06-19 19:23:51 | INFO | Detection gan seed=123 fold=4 AUC=1.0000
+2026-06-19 19:23:51 | INFO | Detection gan seed=123 average AUC=1.0000
+2026-06-19 19:23:51 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_gan_123.csv
+2026-06-19 19:23:51 | INFO | Top 20 detection features for gan seed=123
+2026-06-19 19:23:51 | INFO |   capital-gain | importance=0.203703 real_mean=-0.000000 synthetic_mean=-0.047428 abs_mean_diff=0.047428
+2026-06-19 19:23:51 | INFO |   capital-loss | importance=0.183642 real_mean=-0.000000 synthetic_mean=-0.272938 abs_mean_diff=0.272938
+2026-06-19 19:23:51 | INFO |   fnlwgt | importance=0.152879 real_mean=-0.000000 synthetic_mean=0.609768 abs_mean_diff=0.609768
+2026-06-19 19:23:51 | INFO |   education-num | importance=0.094492 real_mean=-0.000000 synthetic_mean=-0.303179 abs_mean_diff=0.303179
+2026-06-19 19:23:51 | INFO |   hours-per-week | importance=0.062941 real_mean=0.000000 synthetic_mean=0.290060 abs_mean_diff=0.290060
+2026-06-19 19:23:51 | INFO |   race=White | importance=0.046982 real_mean=0.853501 synthetic_mean=0.356227 abs_mean_diff=0.497274
+2026-06-19 19:23:51 | INFO |   age | importance=0.044308 real_mean=0.000000 synthetic_mean=0.473656 abs_mean_diff=0.473656
+2026-06-19 19:23:51 | INFO |   race=Black | importance=0.026622 real_mean=0.096706 synthetic_mean=0.464527 abs_mean_diff=0.367821
+2026-06-19 19:23:51 | INFO |   native-country=Unknown | importance=0.019992 real_mean=0.017928 synthetic_mean=0.302710 abs_mean_diff=0.284782
+2026-06-19 19:23:51 | INFO |   occupation=Protective-serv | importance=0.019091 real_mean=0.020232 synthetic_mean=0.283976 abs_mean_diff=0.263744
+2026-06-19 19:23:51 | INFO |   marital-status=Divorced | importance=0.019066 real_mean=0.135135 synthetic_mean=0.407862 abs_mean_diff=0.272727
+2026-06-19 19:23:51 | INFO |   relationship=Unmarried | importance=0.011479 real_mean=0.104269 synthetic_mean=0.367245 abs_mean_diff=0.262976
+2026-06-19 19:23:51 | INFO |   education=HS-grad | importance=0.010370 real_mean=0.320716 synthetic_mean=0.490709 abs_mean_diff=0.169994
+2026-06-19 19:23:51 | INFO |   native-country=United-States | importance=0.009352 real_mean=0.895577 synthetic_mean=0.650645 abs_mean_diff=0.244932
+2026-06-19 19:23:51 | INFO |   education=Some-college | importance=0.008511 real_mean=0.224816 synthetic_mean=0.469326 abs_mean_diff=0.244510
+2026-06-19 19:23:51 | INFO |   relationship=Husband | importance=0.008481 real_mean=0.405329 synthetic_mean=0.362062 abs_mean_diff=0.043266
+2026-06-19 19:23:51 | INFO |   marital-status=Married-civ-spouse | importance=0.007717 real_mean=0.461456 synthetic_mean=0.423833 abs_mean_diff=0.037623
+2026-06-19 19:23:51 | INFO |   income=>50K | importance=0.007064 real_mean=0.240825 synthetic_mean=0.398687 abs_mean_diff=0.157862
+2026-06-19 19:23:51 | INFO |   education=Bachelors | importance=0.006356 real_mean=0.166040 synthetic_mean=0.007102 abs_mean_diff=0.158937
+2026-06-19 19:23:51 | INFO |   income=<=50K | importance=0.006353 real_mean=0.759175 synthetic_mean=0.601313 abs_mean_diff=0.157862
+2026-06-19 19:23:53 | INFO | Efficacy gan seed=123 real_auc=0.9005 synthetic_auc=0.7906 ratio=0.8779
+2026-06-19 19:23:56 | INFO | Correlation gan seed=123 removing zero-variance columns: ['workclass=Without-pay', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Honduras', 'native-country=Laos', 'native-country=Thailand', 'native-country=Holand-Netherlands']
+2026-06-19 19:23:57 | INFO | Starting cgan training
+2026-06-19 19:23:57 | INFO | cGAN discriminator receives the same label condition as the sample.
+2026-06-19 19:23:57 | INFO | seed=123 strategy=gumbel_softmax epochs=100 device=cuda
+2026-06-19 19:23:57 | INFO | Conditional generator parameters: 89073
+2026-06-19 19:23:57 | INFO | Conditional discriminator parameters: 62721
+2026-06-19 19:23:58 | INFO | cgan seed=123 epoch=1/100 d_loss=0.6843 g_loss=0.7047 real=0.511 fake=0.495
+2026-06-19 19:24:08 | INFO | cgan seed=123 epoch=10/100 d_loss=0.6519 g_loss=0.8614 real=0.479 fake=0.425
+2026-06-19 19:24:18 | INFO | cgan seed=123 epoch=20/100 d_loss=0.6524 g_loss=0.8993 real=0.489 fake=0.415
+2026-06-19 19:24:29 | INFO | cgan seed=123 epoch=30/100 d_loss=0.6305 g_loss=0.9309 real=0.498 fake=0.402
+2026-06-19 19:24:40 | INFO | cgan seed=123 epoch=40/100 d_loss=0.6510 g_loss=0.9081 real=0.484 fake=0.413
+2026-06-19 19:24:50 | INFO | cgan seed=123 epoch=50/100 d_loss=0.6514 g_loss=0.9558 real=0.478 fake=0.399
+2026-06-19 19:25:00 | INFO | cgan seed=123 epoch=60/100 d_loss=0.6403 g_loss=0.9125 real=0.489 fake=0.407
+2026-06-19 19:25:11 | INFO | cgan seed=123 epoch=70/100 d_loss=0.6326 g_loss=1.0133 real=0.493 fake=0.381
+2026-06-19 19:25:21 | INFO | cgan seed=123 epoch=80/100 d_loss=0.6256 g_loss=1.0111 real=0.506 fake=0.380
+2026-06-19 19:25:32 | INFO | cgan seed=123 epoch=90/100 d_loss=0.6212 g_loss=0.9897 real=0.509 fake=0.384
+2026-06-19 19:25:42 | INFO | cgan seed=123 epoch=100/100 d_loss=0.5978 g_loss=1.0851 real=0.536 fake=0.354
+2026-06-19 19:25:42 | INFO | Finished cgan in 105.18 seconds
+2026-06-19 19:25:42 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_checkpoint_epoch_10_123.csv
+2026-06-19 19:25:42 | INFO | Top category frequency mismatches for cgan_checkpoint_epoch_10 seed=123
+2026-06-19 19:25:42 | INFO |   sex=Male real=0.668689 synthetic=0.117399 abs_diff=0.551290
+2026-06-19 19:25:42 | INFO |   sex=Female real=0.331311 synthetic=0.882601 abs_diff=0.551290
+2026-06-19 19:25:42 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.827472 abs_diff=0.499194
+2026-06-19 19:25:42 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.077549 abs_diff=0.383907
+2026-06-19 19:25:42 | INFO |   relationship=Husband real=0.405329 synthetic=0.034590 abs_diff=0.370739
+2026-06-19 19:25:42 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.449171 abs_diff=0.334651
+2026-06-19 19:25:42 | INFO |   workclass=Private real=0.696176 synthetic=0.959037 abs_diff=0.262861
+2026-06-19 19:25:42 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.481265 abs_diff=0.227810
+2026-06-19 19:25:42 | INFO |   education=HS-grad real=0.320716 synthetic=0.487178 abs_diff=0.166462
+2026-06-19 19:25:42 | INFO |   education=Some-college real=0.224816 synthetic=0.060772 abs_diff=0.164043
+2026-06-19 19:25:42 | INFO |   race=White real=0.853501 synthetic=0.988368 abs_diff=0.134866
+2026-06-19 19:25:42 | INFO |   education=Assoc-acdm real=0.032210 synthetic=0.130413 abs_diff=0.098203
+2026-06-19 19:25:42 | INFO |   native-country=United-States real=0.895577 synthetic=0.989980 abs_diff=0.094403
+2026-06-19 19:25:42 | INFO |   occupation=Exec-managerial real=0.123196 synthetic=0.029561 abs_diff=0.093635
+2026-06-19 19:25:42 | INFO |   race=Black real=0.096706 synthetic=0.008983 abs_diff=0.087723
+2026-06-19 19:25:42 | INFO |   occupation=Sales real=0.112101 synthetic=0.025875 abs_diff=0.086225
+2026-06-19 19:25:42 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.050061 abs_diff=0.085074
+2026-06-19 19:25:42 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.045263 abs_diff=0.082655
+2026-06-19 19:25:42 | INFO |   occupation=Other-service real=0.102887 synthetic=0.024301 abs_diff=0.078586
+2026-06-19 19:25:42 | INFO |   workclass=Self-emp-not-inc real=0.078394 synthetic=0.001382 abs_diff=0.077012
+2026-06-19 19:25:42 | INFO | Decoded synthetic validation passed for cgan_checkpoint_epoch_10 seed=123
+2026-06-19 19:25:43 | INFO | Normalized evaluation rows for cgan_checkpoint_epoch_10 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:25:43 | INFO | Evaluation sanity check for cgan_checkpoint_epoch_10 seed=123
+2026-06-19 19:25:43 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:25:43 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:25:43 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:25:43 | INFO | Number of evaluation columns: 115
+2026-06-19 19:25:43 | INFO | Real zero-variance columns for cgan_checkpoint_epoch_10 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:25:43 | INFO | Synthetic zero-variance columns for cgan_checkpoint_epoch_10 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Unknown', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'sex=Unknown', 'native-country=Cambodia', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Japan', 'native-country=Greece', 'native-country=Honduras', 'native-country=Poland', 'native-country=Portugal', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Haiti', 'native-country=Hungary', 'native-country=Nicaragua', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:25:43 | INFO | Columns zero-variance only in synthetic for cgan_checkpoint_epoch_10 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Japan', 'native-country=Greece', 'native-country=Honduras', 'native-country=Poland', 'native-country=Portugal', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Haiti', 'native-country=Hungary', 'native-country=Nicaragua', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Hong']
+2026-06-19 19:25:43 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_checkpoint_epoch_10_123.csv
+2026-06-19 19:25:43 | INFO | Detection cgan_checkpoint_epoch_10 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:25:44 | INFO | Detection cgan_checkpoint_epoch_10 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:25:44 | INFO | Detection cgan_checkpoint_epoch_10 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:25:45 | INFO | Detection cgan_checkpoint_epoch_10 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:25:45 | INFO | Detection cgan_checkpoint_epoch_10 seed=123 average AUC=1.0000
+2026-06-19 19:25:45 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_checkpoint_epoch_10_123.csv
+2026-06-19 19:25:45 | INFO | Top 20 detection features for cgan_checkpoint_epoch_10 seed=123
+2026-06-19 19:25:45 | INFO |   capital-gain | importance=0.292756 real_mean=-0.000000 synthetic_mean=-0.378440 abs_mean_diff=0.378440
+2026-06-19 19:25:45 | INFO |   capital-loss | importance=0.182060 real_mean=-0.000000 synthetic_mean=-0.296767 abs_mean_diff=0.296767
+2026-06-19 19:25:45 | INFO |   hours-per-week | importance=0.120457 real_mean=0.000000 synthetic_mean=-0.286437 abs_mean_diff=0.286437
+2026-06-19 19:25:45 | INFO |   education-num | importance=0.107798 real_mean=-0.000000 synthetic_mean=1.263692 abs_mean_diff=1.263692
+2026-06-19 19:25:45 | INFO |   fnlwgt | importance=0.093788 real_mean=-0.000000 synthetic_mean=-0.964979 abs_mean_diff=0.964979
+2026-06-19 19:25:45 | INFO |   age | importance=0.050084 real_mean=0.000000 synthetic_mean=-0.203693 abs_mean_diff=0.203693
+2026-06-19 19:25:45 | INFO |   sex=Female | importance=0.034005 real_mean=0.331311 synthetic_mean=0.882601 abs_mean_diff=0.551290
+2026-06-19 19:25:45 | INFO |   sex=Male | importance=0.023553 real_mean=0.668689 synthetic_mean=0.117399 abs_mean_diff=0.551290
+2026-06-19 19:25:45 | INFO |   marital-status=Married-civ-spouse | importance=0.017224 real_mean=0.461456 synthetic_mean=0.077549 abs_mean_diff=0.383907
+2026-06-19 19:25:45 | INFO |   marital-status=Never-married | importance=0.013422 real_mean=0.328279 synthetic_mean=0.827472 abs_mean_diff=0.499194
+2026-06-19 19:25:45 | INFO |   relationship=Husband | importance=0.010491 real_mean=0.405329 synthetic_mean=0.034590 abs_mean_diff=0.370739
+2026-06-19 19:25:45 | INFO |   workclass=Private | importance=0.008299 real_mean=0.696176 synthetic_mean=0.959037 abs_mean_diff=0.262861
+2026-06-19 19:25:45 | INFO |   occupation=Adm-clerical | importance=0.007186 real_mean=0.114519 synthetic_mean=0.449171 abs_mean_diff=0.334651
+2026-06-19 19:25:45 | INFO |   race=White | importance=0.006272 real_mean=0.853501 synthetic_mean=0.988368 abs_mean_diff=0.134866
+2026-06-19 19:25:45 | INFO |   workclass=Self-emp-not-inc | importance=0.003274 real_mean=0.078394 synthetic_mean=0.001382 abs_mean_diff=0.077012
+2026-06-19 19:25:45 | INFO |   education=Bachelors | importance=0.003206 real_mean=0.166040 synthetic_mean=0.090602 abs_mean_diff=0.075438
+2026-06-19 19:25:45 | INFO |   education=HS-grad | importance=0.002579 real_mean=0.320716 synthetic_mean=0.487178 abs_mean_diff=0.166462
+2026-06-19 19:25:45 | INFO |   relationship=Not-in-family | importance=0.002515 real_mean=0.253455 synthetic_mean=0.481265 abs_mean_diff=0.227810
+2026-06-19 19:25:45 | INFO |   race=Black | importance=0.002340 real_mean=0.096706 synthetic_mean=0.008983 abs_mean_diff=0.087723
+2026-06-19 19:25:45 | INFO |   education=Assoc-acdm | importance=0.001913 real_mean=0.032210 synthetic_mean=0.130413 abs_mean_diff=0.098203
+2026-06-19 19:25:47 | INFO | Efficacy cgan_checkpoint_epoch_10 seed=123 real_auc=0.9005 synthetic_auc=0.5922 ratio=0.6576
+2026-06-19 19:25:47 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_checkpoint_epoch_20_123.csv
+2026-06-19 19:25:47 | INFO | Top category frequency mismatches for cgan_checkpoint_epoch_20 seed=123
+2026-06-19 19:25:47 | INFO |   sex=Male real=0.668689 synthetic=0.022842 abs_diff=0.645846
+2026-06-19 19:25:47 | INFO |   sex=Female real=0.331311 synthetic=0.976927 abs_diff=0.645616
+2026-06-19 19:25:47 | INFO |   education=Bachelors real=0.166040 synthetic=0.706964 abs_diff=0.540924
+2026-06-19 19:25:47 | INFO |   occupation=Other-service real=0.102887 synthetic=0.539005 abs_diff=0.436118
+2026-06-19 19:25:47 | INFO |   race=Black real=0.096706 synthetic=0.522689 abs_diff=0.425983
+2026-06-19 19:25:47 | INFO |   relationship=Husband real=0.405329 synthetic=0.007525 abs_diff=0.397804
+2026-06-19 19:25:47 | INFO |   race=White real=0.853501 synthetic=0.466677 abs_diff=0.386824
+2026-06-19 19:25:47 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.680436 abs_diff=0.352158
+2026-06-19 19:25:47 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.221706 abs_diff=0.239750
+2026-06-19 19:25:47 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.350584 abs_diff=0.236064
+2026-06-19 19:25:47 | INFO |   relationship=Own-child real=0.156787 synthetic=0.365249 abs_diff=0.208461
+2026-06-19 19:25:47 | INFO |   education=Some-college real=0.224816 synthetic=0.018696 abs_diff=0.206119
+2026-06-19 19:25:47 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.052979 abs_diff=0.200476
+2026-06-19 19:25:47 | INFO |   relationship=Wife real=0.049294 synthetic=0.248925 abs_diff=0.199631
+2026-06-19 19:25:47 | INFO |   workclass=Unknown real=0.057317 synthetic=0.242591 abs_diff=0.185273
+2026-06-19 19:25:47 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.271384 abs_diff=0.167115
+2026-06-19 19:25:47 | INFO |   education=HS-grad real=0.320716 synthetic=0.166040 abs_diff=0.154676
+2026-06-19 19:25:47 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.004223 abs_diff=0.123695
+2026-06-19 19:25:47 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.002918 abs_diff=0.123080
+2026-06-19 19:25:47 | INFO |   occupation=Exec-managerial real=0.123196 synthetic=0.001113 abs_diff=0.122082
+2026-06-19 19:25:47 | INFO | Decoded synthetic validation passed for cgan_checkpoint_epoch_20 seed=123
+2026-06-19 19:25:48 | INFO | Normalized evaluation rows for cgan_checkpoint_epoch_20 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:25:48 | INFO | Evaluation sanity check for cgan_checkpoint_epoch_20 seed=123
+2026-06-19 19:25:48 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:25:48 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:25:48 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:25:48 | INFO | Number of evaluation columns: 115
+2026-06-19 19:25:48 | INFO | Real zero-variance columns for cgan_checkpoint_epoch_20 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:25:48 | INFO | Synthetic zero-variance columns for cgan_checkpoint_epoch_20 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Prof-school', 'education=Doctorate', 'education=Preschool', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Farming-fishing', 'occupation=Priv-house-serv', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'native-country=Cambodia', 'native-country=England', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Honduras', 'native-country=Philippines', 'native-country=Poland', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:25:48 | INFO | Columns zero-variance only in synthetic for cgan_checkpoint_epoch_20 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Prof-school', 'education=Doctorate', 'education=Preschool', 'marital-status=Married-AF-spouse', 'occupation=Farming-fishing', 'occupation=Priv-house-serv', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=England', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Honduras', 'native-country=Philippines', 'native-country=Poland', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:25:48 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_checkpoint_epoch_20_123.csv
+2026-06-19 19:25:48 | INFO | Detection cgan_checkpoint_epoch_20 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:25:49 | INFO | Detection cgan_checkpoint_epoch_20 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:25:49 | INFO | Detection cgan_checkpoint_epoch_20 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:25:50 | INFO | Detection cgan_checkpoint_epoch_20 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:25:50 | INFO | Detection cgan_checkpoint_epoch_20 seed=123 average AUC=1.0000
+2026-06-19 19:25:51 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_checkpoint_epoch_20_123.csv
+2026-06-19 19:25:51 | INFO | Top 20 detection features for cgan_checkpoint_epoch_20 seed=123
+2026-06-19 19:25:51 | INFO |   fnlwgt | importance=0.229370 real_mean=-0.000000 synthetic_mean=2.529262 abs_mean_diff=2.529262
+2026-06-19 19:25:51 | INFO |   capital-loss | importance=0.158904 real_mean=-0.000000 synthetic_mean=-0.931896 abs_mean_diff=0.931896
+2026-06-19 19:25:51 | INFO |   capital-gain | importance=0.135815 real_mean=-0.000000 synthetic_mean=-0.186365 abs_mean_diff=0.186365
+2026-06-19 19:25:51 | INFO |   sex=Female | importance=0.079591 real_mean=0.331311 synthetic_mean=0.976927 abs_mean_diff=0.645616
+2026-06-19 19:25:51 | INFO |   education-num | importance=0.063735 real_mean=-0.000000 synthetic_mean=0.608401 abs_mean_diff=0.608401
+2026-06-19 19:25:51 | INFO |   hours-per-week | importance=0.047849 real_mean=0.000000 synthetic_mean=-0.079784 abs_mean_diff=0.079784
+2026-06-19 19:25:51 | INFO |   sex=Male | importance=0.043852 real_mean=0.668689 synthetic_mean=0.022842 abs_mean_diff=0.645846
+2026-06-19 19:25:51 | INFO |   age | importance=0.039023 real_mean=0.000000 synthetic_mean=-0.064687 abs_mean_diff=0.064687
+2026-06-19 19:25:51 | INFO |   education=Bachelors | importance=0.034502 real_mean=0.166040 synthetic_mean=0.706964 abs_mean_diff=0.540924
+2026-06-19 19:25:51 | INFO |   relationship=Wife | importance=0.022348 real_mean=0.049294 synthetic_mean=0.248925 abs_mean_diff=0.199631
+2026-06-19 19:25:51 | INFO |   occupation=Other-service | importance=0.018714 real_mean=0.102887 synthetic_mean=0.539005 abs_mean_diff=0.436118
+2026-06-19 19:25:51 | INFO |   occupation=Adm-clerical | importance=0.017103 real_mean=0.114519 synthetic_mean=0.350584 abs_mean_diff=0.236064
+2026-06-19 19:25:51 | INFO |   race=Black | importance=0.015100 real_mean=0.096706 synthetic_mean=0.522689 abs_mean_diff=0.425983
+2026-06-19 19:25:51 | INFO |   race=White | importance=0.014606 real_mean=0.853501 synthetic_mean=0.466677 abs_mean_diff=0.386824
+2026-06-19 19:25:51 | INFO |   relationship=Husband | importance=0.010465 real_mean=0.405329 synthetic_mean=0.007525 abs_mean_diff=0.397804
+2026-06-19 19:25:51 | INFO |   income=<=50K | importance=0.008961 real_mean=0.759175 synthetic_mean=0.759175 abs_mean_diff=0.000000
+2026-06-19 19:25:51 | INFO |   marital-status=Never-married | importance=0.007808 real_mean=0.328279 synthetic_mean=0.680436 abs_mean_diff=0.352158
+2026-06-19 19:25:51 | INFO |   relationship=Not-in-family | importance=0.007359 real_mean=0.253455 synthetic_mean=0.052979 abs_mean_diff=0.200476
+2026-06-19 19:25:51 | INFO |   income=>50K | importance=0.006657 real_mean=0.240825 synthetic_mean=0.240825 abs_mean_diff=0.000000
+2026-06-19 19:25:51 | INFO |   education=Some-college | importance=0.005919 real_mean=0.224816 synthetic_mean=0.018696 abs_mean_diff=0.206119
+2026-06-19 19:25:52 | INFO | Efficacy cgan_checkpoint_epoch_20 seed=123 real_auc=0.9005 synthetic_auc=0.7897 ratio=0.8770
+2026-06-19 19:25:52 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_checkpoint_epoch_30_123.csv
+2026-06-19 19:25:52 | INFO | Top category frequency mismatches for cgan_checkpoint_epoch_30 seed=123
+2026-06-19 19:25:52 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.755874 abs_diff=0.620739
+2026-06-19 19:25:52 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.669380 abs_diff=0.554860
+2026-06-19 19:25:52 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.756488 abs_diff=0.503033
+2026-06-19 19:25:52 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.013475 abs_diff=0.314803
+2026-06-19 19:25:52 | INFO |   sex=Female real=0.331311 synthetic=0.632102 abs_diff=0.300791
+2026-06-19 19:25:52 | INFO |   sex=Male real=0.668689 synthetic=0.367898 abs_diff=0.300791
+2026-06-19 19:25:52 | INFO |   race=White real=0.853501 synthetic=0.615095 abs_diff=0.238406
+2026-06-19 19:25:52 | INFO |   education=HS-grad real=0.320716 synthetic=0.558968 abs_diff=0.238252
+2026-06-19 19:25:52 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.226658 abs_diff=0.234797
+2026-06-19 19:25:52 | INFO |   education=Masters real=0.052710 synthetic=0.281404 abs_diff=0.228693
+2026-06-19 19:25:52 | INFO |   relationship=Husband real=0.405329 synthetic=0.221975 abs_diff=0.183354
+2026-06-19 19:25:52 | INFO |   education=Bachelors real=0.166040 synthetic=0.008868 abs_diff=0.157171
+2026-06-19 19:25:52 | INFO |   relationship=Own-child real=0.156787 synthetic=0.000691 abs_diff=0.156096
+2026-06-19 19:25:52 | INFO |   education=Some-college real=0.224816 synthetic=0.073633 abs_diff=0.151182
+2026-06-19 19:25:52 | INFO |   race=Black real=0.096706 synthetic=0.245815 abs_diff=0.149109
+2026-06-19 19:25:52 | INFO |   workclass=Private real=0.696176 synthetic=0.821407 abs_diff=0.125230
+2026-06-19 19:25:52 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.006334 abs_diff=0.121583
+2026-06-19 19:25:52 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.007256 abs_diff=0.118742
+2026-06-19 19:25:52 | INFO |   native-country=Jamaica real=0.002380 synthetic=0.106073 abs_diff=0.103693
+2026-06-19 19:25:52 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.013437 abs_diff=0.090832
+2026-06-19 19:25:52 | INFO | Decoded synthetic validation passed for cgan_checkpoint_epoch_30 seed=123
+2026-06-19 19:25:52 | INFO | Normalized evaluation rows for cgan_checkpoint_epoch_30 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:25:52 | INFO | Evaluation sanity check for cgan_checkpoint_epoch_30 seed=123
+2026-06-19 19:25:52 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:25:52 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:25:52 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:25:52 | INFO | Number of evaluation columns: 115
+2026-06-19 19:25:52 | INFO | Real zero-variance columns for cgan_checkpoint_epoch_30 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:25:52 | INFO | Synthetic zero-variance columns for cgan_checkpoint_epoch_30 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Unknown', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=England', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Greece', 'native-country=China', 'native-country=Honduras', 'native-country=Philippines', 'native-country=Poland', 'native-country=Portugal', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:25:52 | INFO | Columns zero-variance only in synthetic for cgan_checkpoint_epoch_30 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=England', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Greece', 'native-country=China', 'native-country=Honduras', 'native-country=Philippines', 'native-country=Poland', 'native-country=Portugal', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:25:52 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_checkpoint_epoch_30_123.csv
+2026-06-19 19:25:53 | INFO | Detection cgan_checkpoint_epoch_30 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:25:54 | INFO | Detection cgan_checkpoint_epoch_30 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:25:54 | INFO | Detection cgan_checkpoint_epoch_30 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:25:55 | INFO | Detection cgan_checkpoint_epoch_30 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:25:55 | INFO | Detection cgan_checkpoint_epoch_30 seed=123 average AUC=1.0000
+2026-06-19 19:25:56 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_checkpoint_epoch_30_123.csv
+2026-06-19 19:25:56 | INFO | Top 20 detection features for cgan_checkpoint_epoch_30 seed=123
+2026-06-19 19:25:56 | INFO |   hours-per-week | importance=0.190754 real_mean=0.000000 synthetic_mean=-0.447504 abs_mean_diff=0.447504
+2026-06-19 19:25:56 | INFO |   capital-gain | importance=0.167544 real_mean=-0.000000 synthetic_mean=0.016249 abs_mean_diff=0.016249
+2026-06-19 19:25:56 | INFO |   fnlwgt | importance=0.133866 real_mean=-0.000000 synthetic_mean=1.798429 abs_mean_diff=1.798429
+2026-06-19 19:25:56 | INFO |   capital-loss | importance=0.122762 real_mean=-0.000000 synthetic_mean=0.008084 abs_mean_diff=0.008084
+2026-06-19 19:25:56 | INFO |   marital-status=Divorced | importance=0.076221 real_mean=0.135135 synthetic_mean=0.755874 abs_mean_diff=0.620739
+2026-06-19 19:25:56 | INFO |   age | importance=0.052536 real_mean=0.000000 synthetic_mean=0.606943 abs_mean_diff=0.606943
+2026-06-19 19:25:56 | INFO |   education-num | importance=0.038818 real_mean=-0.000000 synthetic_mean=-0.363052 abs_mean_diff=0.363052
+2026-06-19 19:25:56 | INFO |   occupation=Adm-clerical | importance=0.031072 real_mean=0.114519 synthetic_mean=0.669380 abs_mean_diff=0.554860
+2026-06-19 19:25:56 | INFO |   relationship=Not-in-family | importance=0.028023 real_mean=0.253455 synthetic_mean=0.756488 abs_mean_diff=0.503033
+2026-06-19 19:25:56 | INFO |   marital-status=Never-married | importance=0.020812 real_mean=0.328279 synthetic_mean=0.013475 abs_mean_diff=0.314803
+2026-06-19 19:25:56 | INFO |   occupation=Exec-managerial | importance=0.015562 real_mean=0.123196 synthetic_mean=0.208154 abs_mean_diff=0.084959
+2026-06-19 19:25:56 | INFO |   income=>50K | importance=0.015530 real_mean=0.240825 synthetic_mean=0.240825 abs_mean_diff=0.000000
+2026-06-19 19:25:56 | INFO |   marital-status=Married-civ-spouse | importance=0.009777 real_mean=0.461456 synthetic_mean=0.226658 abs_mean_diff=0.234797
+2026-06-19 19:25:56 | INFO |   sex=Female | importance=0.008618 real_mean=0.331311 synthetic_mean=0.632102 abs_mean_diff=0.300791
+2026-06-19 19:25:56 | INFO |   relationship=Own-child | importance=0.008385 real_mean=0.156787 synthetic_mean=0.000691 abs_mean_diff=0.156096
+2026-06-19 19:25:56 | INFO |   education=HS-grad | importance=0.008166 real_mean=0.320716 synthetic_mean=0.558968 abs_mean_diff=0.238252
+2026-06-19 19:25:56 | INFO |   income=<=50K | importance=0.007896 real_mean=0.759175 synthetic_mean=0.759175 abs_mean_diff=0.000000
+2026-06-19 19:25:56 | INFO |   education=Bachelors | importance=0.007360 real_mean=0.166040 synthetic_mean=0.008868 abs_mean_diff=0.157171
+2026-06-19 19:25:56 | INFO |   relationship=Husband | importance=0.006828 real_mean=0.405329 synthetic_mean=0.221975 abs_mean_diff=0.183354
+2026-06-19 19:25:56 | INFO |   race=White | importance=0.006184 real_mean=0.853501 synthetic_mean=0.615095 abs_mean_diff=0.238406
+2026-06-19 19:25:57 | INFO | Efficacy cgan_checkpoint_epoch_30 seed=123 real_auc=0.9005 synthetic_auc=0.7464 ratio=0.8289
+2026-06-19 19:25:57 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_checkpoint_epoch_40_123.csv
+2026-06-19 19:25:57 | INFO | Top category frequency mismatches for cgan_checkpoint_epoch_40 seed=123
+2026-06-19 19:25:57 | INFO |   education=HS-grad real=0.320716 synthetic=0.553977 abs_diff=0.233262
+2026-06-19 19:25:57 | INFO |   workclass=Private real=0.696176 synthetic=0.922489 abs_diff=0.226313
+2026-06-19 19:25:57 | INFO |   occupation=Sales real=0.112101 synthetic=0.329929 abs_diff=0.217829
+2026-06-19 19:25:57 | INFO |   occupation=Other-service real=0.102887 synthetic=0.281903 abs_diff=0.179016
+2026-06-19 19:25:57 | INFO |   education=Some-college real=0.224816 synthetic=0.084651 abs_diff=0.140164
+2026-06-19 19:25:57 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.119472 abs_diff=0.133983
+2026-06-19 19:25:57 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.014435 abs_diff=0.113483
+2026-06-19 19:25:57 | INFO |   relationship=Own-child real=0.156787 synthetic=0.253494 abs_diff=0.096706
+2026-06-19 19:25:57 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.421645 abs_diff=0.093366
+2026-06-19 19:25:57 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.024416 abs_diff=0.090103
+2026-06-19 19:25:57 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.052096 abs_diff=0.083039
+2026-06-19 19:25:57 | INFO |   education=11th real=0.035665 synthetic=0.114481 abs_diff=0.078816
+2026-06-19 19:25:57 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.058930 abs_diff=0.067068
+2026-06-19 19:25:57 | INFO |   education=Bachelors real=0.166040 synthetic=0.229154 abs_diff=0.063114
+2026-06-19 19:25:57 | INFO |   workclass=Self-emp-not-inc real=0.078394 synthetic=0.020040 abs_diff=0.058354
+2026-06-19 19:25:57 | INFO |   race=White real=0.853501 synthetic=0.802135 abs_diff=0.051367
+2026-06-19 19:25:57 | INFO |   sex=Female real=0.331311 synthetic=0.280751 abs_diff=0.050561
+2026-06-19 19:25:57 | INFO |   sex=Male real=0.668689 synthetic=0.719249 abs_diff=0.050561
+2026-06-19 19:25:57 | INFO |   education=Masters real=0.052710 synthetic=0.002534 abs_diff=0.050177
+2026-06-19 19:25:57 | INFO |   native-country=Iran real=0.001536 synthetic=0.049178 abs_diff=0.047643
+2026-06-19 19:25:57 | INFO | Decoded synthetic validation passed for cgan_checkpoint_epoch_40 seed=123
+2026-06-19 19:25:57 | INFO | Normalized evaluation rows for cgan_checkpoint_epoch_40 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:25:57 | INFO | Evaluation sanity check for cgan_checkpoint_epoch_40 seed=123
+2026-06-19 19:25:57 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:25:57 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:25:57 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:25:57 | INFO | Number of evaluation columns: 115
+2026-06-19 19:25:58 | INFO | Real zero-variance columns for cgan_checkpoint_epoch_40 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:25:58 | INFO | Synthetic zero-variance columns for cgan_checkpoint_epoch_40 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Preschool', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=Puerto-Rico', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Greece', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Ecuador', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:25:58 | INFO | Columns zero-variance only in synthetic for cgan_checkpoint_epoch_40 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Preschool', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=Puerto-Rico', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Greece', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Ecuador', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:25:58 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_checkpoint_epoch_40_123.csv
+2026-06-19 19:25:58 | INFO | Detection cgan_checkpoint_epoch_40 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:25:59 | INFO | Detection cgan_checkpoint_epoch_40 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:25:59 | INFO | Detection cgan_checkpoint_epoch_40 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:26:00 | INFO | Detection cgan_checkpoint_epoch_40 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:26:00 | INFO | Detection cgan_checkpoint_epoch_40 seed=123 average AUC=1.0000
+2026-06-19 19:26:01 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_checkpoint_epoch_40_123.csv
+2026-06-19 19:26:01 | INFO | Top 20 detection features for cgan_checkpoint_epoch_40 seed=123
+2026-06-19 19:26:01 | INFO |   capital-gain | importance=0.389764 real_mean=-0.000000 synthetic_mean=-0.419016 abs_mean_diff=0.419016
+2026-06-19 19:26:01 | INFO |   capital-loss | importance=0.239351 real_mean=-0.000000 synthetic_mean=-0.029661 abs_mean_diff=0.029661
+2026-06-19 19:26:01 | INFO |   hours-per-week | importance=0.153620 real_mean=0.000000 synthetic_mean=0.588284 abs_mean_diff=0.588284
+2026-06-19 19:26:01 | INFO |   fnlwgt | importance=0.045802 real_mean=-0.000000 synthetic_mean=0.622673 abs_mean_diff=0.622673
+2026-06-19 19:26:01 | INFO |   education-num | importance=0.036640 real_mean=-0.000000 synthetic_mean=0.020054 abs_mean_diff=0.020054
+2026-06-19 19:26:01 | INFO |   age | importance=0.030614 real_mean=0.000000 synthetic_mean=-0.397372 abs_mean_diff=0.397372
+2026-06-19 19:26:01 | INFO |   occupation=Sales | importance=0.012854 real_mean=0.112101 synthetic_mean=0.329929 abs_mean_diff=0.217829
+2026-06-19 19:26:01 | INFO |   workclass=Private | importance=0.009117 real_mean=0.696176 synthetic_mean=0.922489 abs_mean_diff=0.226313
+2026-06-19 19:26:01 | INFO |   education=HS-grad | importance=0.008221 real_mean=0.320716 synthetic_mean=0.553977 abs_mean_diff=0.233262
+2026-06-19 19:26:01 | INFO |   occupation=Prof-specialty | importance=0.007560 real_mean=0.127918 synthetic_mean=0.014435 abs_mean_diff=0.113483
+2026-06-19 19:26:01 | INFO |   occupation=Other-service | importance=0.005959 real_mean=0.102887 synthetic_mean=0.281903 abs_mean_diff=0.179016
+2026-06-19 19:26:01 | INFO |   education=Some-college | importance=0.004947 real_mean=0.224816 synthetic_mean=0.084651 abs_mean_diff=0.140164
+2026-06-19 19:26:01 | INFO |   marital-status=Married-civ-spouse | importance=0.004153 real_mean=0.461456 synthetic_mean=0.480613 abs_mean_diff=0.019157
+2026-06-19 19:26:01 | INFO |   education=Bachelors | importance=0.003783 real_mean=0.166040 synthetic_mean=0.229154 abs_mean_diff=0.063114
+2026-06-19 19:26:01 | INFO |   income=>50K | importance=0.003486 real_mean=0.240825 synthetic_mean=0.240825 abs_mean_diff=0.000000
+2026-06-19 19:26:01 | INFO |   income=<=50K | importance=0.003156 real_mean=0.759175 synthetic_mean=0.759175 abs_mean_diff=0.000000
+2026-06-19 19:26:01 | INFO |   occupation=Adm-clerical | importance=0.003152 real_mean=0.114519 synthetic_mean=0.024416 abs_mean_diff=0.090103
+2026-06-19 19:26:01 | INFO |   education=Masters | importance=0.002784 real_mean=0.052710 synthetic_mean=0.002534 abs_mean_diff=0.050177
+2026-06-19 19:26:01 | INFO |   marital-status=Never-married | importance=0.002504 real_mean=0.328279 synthetic_mean=0.421645 abs_mean_diff=0.093366
+2026-06-19 19:26:01 | INFO |   native-country=Iran | importance=0.002383 real_mean=0.001536 synthetic_mean=0.049178 abs_mean_diff=0.047643
+2026-06-19 19:26:02 | INFO | Efficacy cgan_checkpoint_epoch_40 seed=123 real_auc=0.9005 synthetic_auc=0.6934 ratio=0.7700
+2026-06-19 19:26:02 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_checkpoint_epoch_50_123.csv
+2026-06-19 19:26:02 | INFO | Top category frequency mismatches for cgan_checkpoint_epoch_50 seed=123
+2026-06-19 19:26:02 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.639435 abs_diff=0.504300
+2026-06-19 19:26:02 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.454891 abs_diff=0.350622
+2026-06-19 19:26:02 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.005144 abs_diff=0.323134
+2026-06-19 19:26:02 | INFO |   sex=Female real=0.331311 synthetic=0.598127 abs_diff=0.266815
+2026-06-19 19:26:02 | INFO |   sex=Male real=0.668689 synthetic=0.401873 abs_diff=0.266815
+2026-06-19 19:26:02 | INFO |   occupation=Exec-managerial real=0.123196 synthetic=0.344441 abs_diff=0.221245
+2026-06-19 19:26:02 | INFO |   relationship=Own-child real=0.156787 synthetic=0.001612 abs_diff=0.155175
+2026-06-19 19:26:02 | INFO |   workclass=Private real=0.696176 synthetic=0.828547 abs_diff=0.132371
+2026-06-19 19:26:02 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.343750 abs_diff=0.117706
+2026-06-19 19:26:02 | INFO |   education=Assoc-voc real=0.041884 synthetic=0.153256 abs_diff=0.111371
+2026-06-19 19:26:02 | INFO |   race=White real=0.853501 synthetic=0.959229 abs_diff=0.105728
+2026-06-19 19:26:02 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.025875 abs_diff=0.102042
+2026-06-19 19:26:02 | INFO |   occupation=Unknown real=0.057548 synthetic=0.157939 abs_diff=0.100392
+2026-06-19 19:26:02 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.157939 abs_diff=0.095516
+2026-06-19 19:26:02 | INFO |   education=HS-grad real=0.320716 synthetic=0.411817 abs_diff=0.091101
+2026-06-19 19:26:02 | INFO |   native-country=United-States real=0.895577 synthetic=0.979615 abs_diff=0.084037
+2026-06-19 19:26:02 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.043612 abs_diff=0.082386
+2026-06-19 19:26:02 | INFO |   education=Bachelors real=0.166040 synthetic=0.084037 abs_diff=0.082002
+2026-06-19 19:26:02 | INFO |   workclass=Federal-gov real=0.029139 synthetic=0.106265 abs_diff=0.077127
+2026-06-19 19:26:02 | INFO |   race=Black real=0.096706 synthetic=0.032632 abs_diff=0.064074
+2026-06-19 19:26:02 | INFO | Decoded synthetic validation passed for cgan_checkpoint_epoch_50 seed=123
+2026-06-19 19:26:02 | INFO | Normalized evaluation rows for cgan_checkpoint_epoch_50 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:26:02 | INFO | Evaluation sanity check for cgan_checkpoint_epoch_50 seed=123
+2026-06-19 19:26:02 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:26:02 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:26:02 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:26:02 | INFO | Number of evaluation columns: 115
+2026-06-19 19:26:02 | INFO | Real zero-variance columns for cgan_checkpoint_epoch_50 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:02 | INFO | Synthetic zero-variance columns for cgan_checkpoint_epoch_50 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Preschool', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Other', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Iran', 'native-country=Honduras', 'native-country=Philippines', 'native-country=Italy', 'native-country=Poland', 'native-country=Jamaica', 'native-country=Vietnam', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:02 | INFO | Columns zero-variance only in synthetic for cgan_checkpoint_epoch_50 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Preschool', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'race=Other', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Iran', 'native-country=Honduras', 'native-country=Philippines', 'native-country=Italy', 'native-country=Poland', 'native-country=Jamaica', 'native-country=Vietnam', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:26:02 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_checkpoint_epoch_50_123.csv
+2026-06-19 19:26:03 | INFO | Detection cgan_checkpoint_epoch_50 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:26:03 | INFO | Detection cgan_checkpoint_epoch_50 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:26:04 | INFO | Detection cgan_checkpoint_epoch_50 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:26:05 | INFO | Detection cgan_checkpoint_epoch_50 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:26:05 | INFO | Detection cgan_checkpoint_epoch_50 seed=123 average AUC=1.0000
+2026-06-19 19:26:05 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_checkpoint_epoch_50_123.csv
+2026-06-19 19:26:05 | INFO | Top 20 detection features for cgan_checkpoint_epoch_50 seed=123
+2026-06-19 19:26:05 | INFO |   capital-gain | importance=0.422864 real_mean=-0.000000 synthetic_mean=-1.125132 abs_mean_diff=1.125132
+2026-06-19 19:26:05 | INFO |   capital-loss | importance=0.128840 real_mean=-0.000000 synthetic_mean=-0.163354 abs_mean_diff=0.163354
+2026-06-19 19:26:05 | INFO |   fnlwgt | importance=0.117046 real_mean=-0.000000 synthetic_mean=-1.659975 abs_mean_diff=1.659975
+2026-06-19 19:26:05 | INFO |   marital-status=Divorced | importance=0.053571 real_mean=0.135135 synthetic_mean=0.639435 abs_mean_diff=0.504300
+2026-06-19 19:26:05 | INFO |   hours-per-week | importance=0.052435 real_mean=0.000000 synthetic_mean=-0.234729 abs_mean_diff=0.234729
+2026-06-19 19:26:05 | INFO |   education-num | importance=0.040799 real_mean=-0.000000 synthetic_mean=-0.149122 abs_mean_diff=0.149122
+2026-06-19 19:26:05 | INFO |   age | importance=0.030244 real_mean=0.000000 synthetic_mean=0.240474 abs_mean_diff=0.240474
+2026-06-19 19:26:05 | INFO |   marital-status=Never-married | importance=0.024685 real_mean=0.328279 synthetic_mean=0.005144 abs_mean_diff=0.323134
+2026-06-19 19:26:05 | INFO |   occupation=Exec-managerial | importance=0.018275 real_mean=0.123196 synthetic_mean=0.344441 abs_mean_diff=0.221245
+2026-06-19 19:26:05 | INFO |   relationship=Unmarried | importance=0.016702 real_mean=0.104269 synthetic_mean=0.454891 abs_mean_diff=0.350622
+2026-06-19 19:26:05 | INFO |   relationship=Own-child | importance=0.010555 real_mean=0.156787 synthetic_mean=0.001612 abs_mean_diff=0.155175
+2026-06-19 19:26:05 | INFO |   relationship=Husband | importance=0.007316 real_mean=0.405329 synthetic_mean=0.366285 abs_mean_diff=0.039043
+2026-06-19 19:26:05 | INFO |   marital-status=Married-civ-spouse | importance=0.005698 real_mean=0.461456 synthetic_mean=0.343750 abs_mean_diff=0.117706
+2026-06-19 19:26:05 | INFO |   education=HS-grad | importance=0.005384 real_mean=0.320716 synthetic_mean=0.411817 abs_mean_diff=0.091101
+2026-06-19 19:26:05 | INFO |   sex=Male | importance=0.005242 real_mean=0.668689 synthetic_mean=0.401873 abs_mean_diff=0.266815
+2026-06-19 19:26:05 | INFO |   income=<=50K | importance=0.004963 real_mean=0.759175 synthetic_mean=0.759175 abs_mean_diff=0.000000
+2026-06-19 19:26:05 | INFO |   sex=Female | importance=0.004774 real_mean=0.331311 synthetic_mean=0.598127 abs_mean_diff=0.266815
+2026-06-19 19:26:05 | INFO |   workclass=Federal-gov | importance=0.004704 real_mean=0.029139 synthetic_mean=0.106265 abs_mean_diff=0.077127
+2026-06-19 19:26:05 | INFO |   education=Assoc-voc | importance=0.004415 real_mean=0.041884 synthetic_mean=0.153256 abs_mean_diff=0.111371
+2026-06-19 19:26:05 | INFO |   workclass=Private | importance=0.003980 real_mean=0.696176 synthetic_mean=0.828547 abs_mean_diff=0.132371
+2026-06-19 19:26:07 | INFO | Efficacy cgan_checkpoint_epoch_50 seed=123 real_auc=0.9005 synthetic_auc=0.5938 ratio=0.6594
+2026-06-19 19:26:07 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_checkpoint_epoch_60_123.csv
+2026-06-19 19:26:07 | INFO | Top category frequency mismatches for cgan_checkpoint_epoch_60 seed=123
+2026-06-19 19:26:07 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.512515 abs_diff=0.259060
+2026-06-19 19:26:07 | INFO |   education=Some-college real=0.224816 synthetic=0.437961 abs_diff=0.213145
+2026-06-19 19:26:07 | INFO |   occupation=Other-service real=0.102887 synthetic=0.288007 abs_diff=0.185120
+2026-06-19 19:26:07 | INFO |   native-country=Unknown real=0.017928 synthetic=0.188997 abs_diff=0.171069
+2026-06-19 19:26:07 | INFO |   education=HS-grad real=0.320716 synthetic=0.183891 abs_diff=0.136824
+2026-06-19 19:26:07 | INFO |   sex=Female real=0.331311 synthetic=0.201743 abs_diff=0.129568
+2026-06-19 19:26:07 | INFO |   sex=Male real=0.668689 synthetic=0.798257 abs_diff=0.129568
+2026-06-19 19:26:07 | INFO |   relationship=Own-child real=0.156787 synthetic=0.038851 abs_diff=0.117936
+2026-06-19 19:26:07 | INFO |   native-country=United-States real=0.895577 synthetic=0.780098 abs_diff=0.115479
+2026-06-19 19:26:07 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.013053 abs_diff=0.091216
+2026-06-19 19:26:07 | INFO |   education=Assoc-voc real=0.041884 synthetic=0.108799 abs_diff=0.066915
+2026-06-19 19:26:07 | INFO |   workclass=Self-emp-not-inc real=0.078394 synthetic=0.016047 abs_diff=0.062346
+2026-06-19 19:26:07 | INFO |   workclass=Private real=0.696176 synthetic=0.755605 abs_diff=0.059429
+2026-06-19 19:26:07 | INFO |   occupation=Unknown real=0.057548 synthetic=0.000077 abs_diff=0.057471
+2026-06-19 19:26:07 | INFO |   workclass=Unknown real=0.057317 synthetic=0.000154 abs_diff=0.057164
+2026-06-19 19:26:07 | INFO |   occupation=Machine-op-inspct real=0.061847 synthetic=0.005260 abs_diff=0.056588
+2026-06-19 19:26:07 | INFO |   occupation=Sales real=0.112101 synthetic=0.164158 abs_diff=0.052058
+2026-06-19 19:26:07 | INFO |   workclass=State-gov real=0.039350 synthetic=0.089105 abs_diff=0.049754
+2026-06-19 19:26:07 | INFO |   relationship=Wife real=0.049294 synthetic=0.000192 abs_diff=0.049102
+2026-06-19 19:26:07 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.067222 abs_diff=0.047297
+2026-06-19 19:26:07 | INFO | Decoded synthetic validation passed for cgan_checkpoint_epoch_60 seed=123
+2026-06-19 19:26:07 | INFO | Normalized evaluation rows for cgan_checkpoint_epoch_60 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:26:07 | INFO | Evaluation sanity check for cgan_checkpoint_epoch_60 seed=123
+2026-06-19 19:26:07 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:26:07 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:26:07 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:26:07 | INFO | Number of evaluation columns: 115
+2026-06-19 19:26:07 | INFO | Real zero-variance columns for cgan_checkpoint_epoch_60 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:07 | INFO | Synthetic zero-variance columns for cgan_checkpoint_epoch_60 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=1st-4th', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:07 | INFO | Columns zero-variance only in synthetic for cgan_checkpoint_epoch_60 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=1st-4th', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:26:07 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_checkpoint_epoch_60_123.csv
+2026-06-19 19:26:08 | INFO | Detection cgan_checkpoint_epoch_60 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:26:09 | INFO | Detection cgan_checkpoint_epoch_60 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:26:09 | INFO | Detection cgan_checkpoint_epoch_60 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:26:10 | INFO | Detection cgan_checkpoint_epoch_60 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:26:10 | INFO | Detection cgan_checkpoint_epoch_60 seed=123 average AUC=1.0000
+2026-06-19 19:26:11 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_checkpoint_epoch_60_123.csv
+2026-06-19 19:26:11 | INFO | Top 20 detection features for cgan_checkpoint_epoch_60 seed=123
+2026-06-19 19:26:11 | INFO |   capital-gain | importance=0.359928 real_mean=-0.000000 synthetic_mean=0.016021 abs_mean_diff=0.016021
+2026-06-19 19:26:11 | INFO |   capital-loss | importance=0.238205 real_mean=-0.000000 synthetic_mean=-0.208712 abs_mean_diff=0.208712
+2026-06-19 19:26:11 | INFO |   education-num | importance=0.075264 real_mean=-0.000000 synthetic_mean=0.202857 abs_mean_diff=0.202857
+2026-06-19 19:26:11 | INFO |   hours-per-week | importance=0.070772 real_mean=0.000000 synthetic_mean=0.320761 abs_mean_diff=0.320761
+2026-06-19 19:26:11 | INFO |   fnlwgt | importance=0.050859 real_mean=-0.000000 synthetic_mean=-0.106132 abs_mean_diff=0.106132
+2026-06-19 19:26:11 | INFO |   age | importance=0.038860 real_mean=0.000000 synthetic_mean=-0.256173 abs_mean_diff=0.256173
+2026-06-19 19:26:11 | INFO |   occupation=Other-service | importance=0.016902 real_mean=0.102887 synthetic_mean=0.288007 abs_mean_diff=0.185120
+2026-06-19 19:26:11 | INFO |   education=Some-college | importance=0.015640 real_mean=0.224816 synthetic_mean=0.437961 abs_mean_diff=0.213145
+2026-06-19 19:26:11 | INFO |   native-country=Unknown | importance=0.014921 real_mean=0.017928 synthetic_mean=0.188997 abs_mean_diff=0.171069
+2026-06-19 19:26:11 | INFO |   relationship=Not-in-family | importance=0.014327 real_mean=0.253455 synthetic_mean=0.512515 abs_mean_diff=0.259060
+2026-06-19 19:26:11 | INFO |   education=HS-grad | importance=0.008697 real_mean=0.320716 synthetic_mean=0.183891 abs_mean_diff=0.136824
+2026-06-19 19:26:11 | INFO |   sex=Female | importance=0.007931 real_mean=0.331311 synthetic_mean=0.201743 abs_mean_diff=0.129569
+2026-06-19 19:26:11 | INFO |   relationship=Own-child | importance=0.006297 real_mean=0.156787 synthetic_mean=0.038851 abs_mean_diff=0.117936
+2026-06-19 19:26:11 | INFO |   sex=Male | importance=0.006265 real_mean=0.668689 synthetic_mean=0.798257 abs_mean_diff=0.129568
+2026-06-19 19:26:11 | INFO |   native-country=United-States | importance=0.005182 real_mean=0.895577 synthetic_mean=0.780098 abs_mean_diff=0.115479
+2026-06-19 19:26:11 | INFO |   relationship=Unmarried | importance=0.005040 real_mean=0.104269 synthetic_mean=0.013053 abs_mean_diff=0.091216
+2026-06-19 19:26:11 | INFO |   marital-status=Married-civ-spouse | importance=0.004860 real_mean=0.461456 synthetic_mean=0.467560 abs_mean_diff=0.006104
+2026-06-19 19:26:11 | INFO |   relationship=Husband | importance=0.003598 real_mean=0.405329 synthetic_mean=0.434045 abs_mean_diff=0.028716
+2026-06-19 19:26:11 | INFO |   income=>50K | importance=0.003572 real_mean=0.240825 synthetic_mean=0.240825 abs_mean_diff=0.000000
+2026-06-19 19:26:11 | INFO |   marital-status=Never-married | importance=0.003484 real_mean=0.328279 synthetic_mean=0.340909 abs_mean_diff=0.012631
+2026-06-19 19:26:12 | INFO | Efficacy cgan_checkpoint_epoch_60 seed=123 real_auc=0.9005 synthetic_auc=0.7398 ratio=0.8216
+2026-06-19 19:26:13 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_checkpoint_epoch_70_123.csv
+2026-06-19 19:26:13 | INFO | Top category frequency mismatches for cgan_checkpoint_epoch_70 seed=123
+2026-06-19 19:26:13 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.515625 abs_diff=0.187346
+2026-06-19 19:26:13 | INFO |   education=Assoc-voc real=0.041884 synthetic=0.226044 abs_diff=0.184160
+2026-06-19 19:26:13 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.294802 abs_diff=0.166884
+2026-06-19 19:26:13 | INFO |   relationship=Husband real=0.405329 synthetic=0.248887 abs_diff=0.156442
+2026-06-19 19:26:13 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.394733 abs_diff=0.141278
+2026-06-19 19:26:13 | INFO |   occupation=Handlers-cleaners real=0.041999 synthetic=0.180590 abs_diff=0.138590
+2026-06-19 19:26:13 | INFO |   education=HS-grad real=0.320716 synthetic=0.189266 abs_diff=0.131450
+2026-06-19 19:26:13 | INFO |   sex=Male real=0.668689 synthetic=0.547489 abs_diff=0.121199
+2026-06-19 19:26:13 | INFO |   sex=Female real=0.331311 synthetic=0.452511 abs_diff=0.121199
+2026-06-19 19:26:13 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.039427 abs_diff=0.095708
+2026-06-19 19:26:13 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.034053 abs_diff=0.091946
+2026-06-19 19:26:13 | INFO |   native-country=United-States real=0.895577 synthetic=0.986755 abs_diff=0.091178
+2026-06-19 19:26:13 | INFO |   relationship=Wife real=0.049294 synthetic=0.136095 abs_diff=0.086801
+2026-06-19 19:26:13 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.028140 abs_diff=0.086379
+2026-06-19 19:26:13 | INFO |   education=Masters real=0.052710 synthetic=0.138936 abs_diff=0.086225
+2026-06-19 19:26:13 | INFO |   workclass=Local-gov real=0.064765 synthetic=0.150338 abs_diff=0.085573
+2026-06-19 19:26:13 | INFO |   occupation=Protective-serv real=0.020232 synthetic=0.099201 abs_diff=0.078970
+2026-06-19 19:26:13 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.028755 abs_diff=0.075514
+2026-06-19 19:26:13 | INFO |   occupation=Other-service real=0.102887 synthetic=0.029023 abs_diff=0.073864
+2026-06-19 19:26:13 | INFO |   occupation=Exec-managerial real=0.123196 synthetic=0.054860 abs_diff=0.068335
+2026-06-19 19:26:13 | INFO | Decoded synthetic validation passed for cgan_checkpoint_epoch_70 seed=123
+2026-06-19 19:26:13 | INFO | Normalized evaluation rows for cgan_checkpoint_epoch_70 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:26:13 | INFO | Evaluation sanity check for cgan_checkpoint_epoch_70 seed=123
+2026-06-19 19:26:13 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:26:13 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:26:13 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:26:13 | INFO | Number of evaluation columns: 115
+2026-06-19 19:26:13 | INFO | Real zero-variance columns for cgan_checkpoint_epoch_70 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:13 | INFO | Synthetic zero-variance columns for cgan_checkpoint_epoch_70 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=7th-8th', 'education=5th-6th', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Priv-house-serv', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:13 | INFO | Columns zero-variance only in synthetic for cgan_checkpoint_epoch_70 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=7th-8th', 'education=5th-6th', 'marital-status=Married-AF-spouse', 'occupation=Priv-house-serv', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:26:13 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_checkpoint_epoch_70_123.csv
+2026-06-19 19:26:14 | INFO | Detection cgan_checkpoint_epoch_70 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:26:14 | INFO | Detection cgan_checkpoint_epoch_70 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:26:15 | INFO | Detection cgan_checkpoint_epoch_70 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:26:16 | INFO | Detection cgan_checkpoint_epoch_70 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:26:16 | INFO | Detection cgan_checkpoint_epoch_70 seed=123 average AUC=1.0000
+2026-06-19 19:26:17 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_checkpoint_epoch_70_123.csv
+2026-06-19 19:26:17 | INFO | Top 20 detection features for cgan_checkpoint_epoch_70 seed=123
+2026-06-19 19:26:17 | INFO |   capital-gain | importance=0.281291 real_mean=-0.000000 synthetic_mean=0.136806 abs_mean_diff=0.136806
+2026-06-19 19:26:17 | INFO |   capital-loss | importance=0.226568 real_mean=-0.000000 synthetic_mean=-0.226692 abs_mean_diff=0.226692
+2026-06-19 19:26:17 | INFO |   hours-per-week | importance=0.109693 real_mean=0.000000 synthetic_mean=-0.457832 abs_mean_diff=0.457832
+2026-06-19 19:26:17 | INFO |   age | importance=0.093951 real_mean=0.000000 synthetic_mean=-1.002652 abs_mean_diff=1.002652
+2026-06-19 19:26:17 | INFO |   education-num | importance=0.058198 real_mean=-0.000000 synthetic_mean=0.329793 abs_mean_diff=0.329793
+2026-06-19 19:26:17 | INFO |   fnlwgt | importance=0.049220 real_mean=-0.000000 synthetic_mean=-0.197561 abs_mean_diff=0.197561
+2026-06-19 19:26:17 | INFO |   education=Assoc-voc | importance=0.029954 real_mean=0.041884 synthetic_mean=0.226044 abs_mean_diff=0.184160
+2026-06-19 19:26:17 | INFO |   marital-status=Never-married | importance=0.014567 real_mean=0.328279 synthetic_mean=0.515625 abs_mean_diff=0.187346
+2026-06-19 19:26:17 | INFO |   occupation=Handlers-cleaners | importance=0.013548 real_mean=0.041999 synthetic_mean=0.180590 abs_mean_diff=0.138590
+2026-06-19 19:26:17 | INFO |   marital-status=Married-civ-spouse | importance=0.011209 real_mean=0.461456 synthetic_mean=0.395347 abs_mean_diff=0.066109
+2026-06-19 19:26:17 | INFO |   relationship=Husband | importance=0.009965 real_mean=0.405329 synthetic_mean=0.248887 abs_mean_diff=0.156442
+2026-06-19 19:26:17 | INFO |   relationship=Not-in-family | importance=0.005831 real_mean=0.253455 synthetic_mean=0.394733 abs_mean_diff=0.141278
+2026-06-19 19:26:17 | INFO |   occupation=Prof-specialty | importance=0.005313 real_mean=0.127918 synthetic_mean=0.294802 abs_mean_diff=0.166884
+2026-06-19 19:26:17 | INFO |   native-country=United-States | importance=0.005171 real_mean=0.895577 synthetic_mean=0.986755 abs_mean_diff=0.091178
+2026-06-19 19:26:17 | INFO |   education=Some-college | importance=0.005041 real_mean=0.224816 synthetic_mean=0.245201 abs_mean_diff=0.020385
+2026-06-19 19:26:17 | INFO |   education=HS-grad | importance=0.004478 real_mean=0.320716 synthetic_mean=0.189266 abs_mean_diff=0.131450
+2026-06-19 19:26:17 | INFO |   occupation=Protective-serv | importance=0.004382 real_mean=0.020232 synthetic_mean=0.099201 abs_mean_diff=0.078970
+2026-06-19 19:26:17 | INFO |   occupation=Adm-clerical | importance=0.004307 real_mean=0.114519 synthetic_mean=0.028140 abs_mean_diff=0.086379
+2026-06-19 19:26:17 | INFO |   occupation=Other-service | importance=0.004037 real_mean=0.102887 synthetic_mean=0.029023 abs_mean_diff=0.073864
+2026-06-19 19:26:17 | INFO |   workclass=Unknown | importance=0.003783 real_mean=0.057317 synthetic_mean=0.001420 abs_mean_diff=0.055897
+2026-06-19 19:26:18 | INFO | Efficacy cgan_checkpoint_epoch_70 seed=123 real_auc=0.9005 synthetic_auc=0.8037 ratio=0.8925
+2026-06-19 19:26:18 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_checkpoint_epoch_80_123.csv
+2026-06-19 19:26:18 | INFO | Top category frequency mismatches for cgan_checkpoint_epoch_80 seed=123
+2026-06-19 19:26:18 | INFO |   education=Some-college real=0.224816 synthetic=0.063613 abs_diff=0.161202
+2026-06-19 19:26:18 | INFO |   race=Amer-Indian-Eskimo real=0.009828 synthetic=0.158669 abs_diff=0.148841
+2026-06-19 19:26:18 | INFO |   relationship=Own-child real=0.156787 synthetic=0.283861 abs_diff=0.127073
+2026-06-19 19:26:18 | INFO |   occupation=Unknown real=0.057548 synthetic=0.177941 abs_diff=0.120393
+2026-06-19 19:26:18 | INFO |   workclass=Unknown real=0.057317 synthetic=0.170301 abs_diff=0.112984
+2026-06-19 19:26:18 | INFO |   native-country=United-States real=0.895577 synthetic=0.994241 abs_diff=0.098664
+2026-06-19 19:26:18 | INFO |   education=HS-grad real=0.320716 synthetic=0.413621 abs_diff=0.092905
+2026-06-19 19:26:18 | INFO |   education=11th real=0.035665 synthetic=0.118550 abs_diff=0.082885
+2026-06-19 19:26:18 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.056319 abs_diff=0.069679
+2026-06-19 19:26:18 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.392391 abs_diff=0.069065
+2026-06-19 19:26:18 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.186540 abs_diff=0.066915
+2026-06-19 19:26:18 | INFO |   race=Black real=0.096706 synthetic=0.032709 abs_diff=0.063997
+2026-06-19 19:26:18 | INFO |   workclass=Self-emp-not-inc real=0.078394 synthetic=0.018773 abs_diff=0.059621
+2026-06-19 19:26:18 | INFO |   marital-status=Widowed real=0.030866 synthetic=0.086187 abs_diff=0.055321
+2026-06-19 19:26:18 | INFO |   race=White real=0.853501 synthetic=0.803900 abs_diff=0.049601
+2026-06-19 19:26:18 | INFO |   workclass=Private real=0.696176 synthetic=0.646806 abs_diff=0.049370
+2026-06-19 19:26:18 | INFO |   sex=Female real=0.331311 synthetic=0.284628 abs_diff=0.046683
+2026-06-19 19:26:18 | INFO |   sex=Male real=0.668689 synthetic=0.715372 abs_diff=0.046683
+2026-06-19 19:26:18 | INFO |   education=Masters real=0.052710 synthetic=0.098626 abs_diff=0.045915
+2026-06-19 19:26:18 | INFO |   education=Bachelors real=0.166040 synthetic=0.121430 abs_diff=0.044610
+2026-06-19 19:26:18 | INFO | Decoded synthetic validation passed for cgan_checkpoint_epoch_80 seed=123
+2026-06-19 19:26:19 | INFO | Normalized evaluation rows for cgan_checkpoint_epoch_80 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:26:19 | INFO | Evaluation sanity check for cgan_checkpoint_epoch_80 seed=123
+2026-06-19 19:26:19 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:26:19 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:26:19 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:26:19 | INFO | Number of evaluation columns: 115
+2026-06-19 19:26:19 | INFO | Real zero-variance columns for cgan_checkpoint_epoch_80 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:19 | INFO | Synthetic zero-variance columns for cgan_checkpoint_epoch_80 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=5th-6th', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Greece', 'native-country=South', 'native-country=Iran', 'native-country=Honduras', 'native-country=Poland', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:19 | INFO | Columns zero-variance only in synthetic for cgan_checkpoint_epoch_80 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=5th-6th', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Greece', 'native-country=South', 'native-country=Iran', 'native-country=Honduras', 'native-country=Poland', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:26:19 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_checkpoint_epoch_80_123.csv
+2026-06-19 19:26:19 | INFO | Detection cgan_checkpoint_epoch_80 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:26:20 | INFO | Detection cgan_checkpoint_epoch_80 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:26:21 | INFO | Detection cgan_checkpoint_epoch_80 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:26:22 | INFO | Detection cgan_checkpoint_epoch_80 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:26:22 | INFO | Detection cgan_checkpoint_epoch_80 seed=123 average AUC=1.0000
+2026-06-19 19:26:23 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_checkpoint_epoch_80_123.csv
+2026-06-19 19:26:23 | INFO | Top 20 detection features for cgan_checkpoint_epoch_80 seed=123
+2026-06-19 19:26:23 | INFO |   capital-gain | importance=0.286611 real_mean=-0.000000 synthetic_mean=0.046463 abs_mean_diff=0.046463
+2026-06-19 19:26:23 | INFO |   fnlwgt | importance=0.220283 real_mean=-0.000000 synthetic_mean=-1.230814 abs_mean_diff=1.230814
+2026-06-19 19:26:23 | INFO |   capital-loss | importance=0.179775 real_mean=-0.000000 synthetic_mean=-0.210819 abs_mean_diff=0.210819
+2026-06-19 19:26:23 | INFO |   hours-per-week | importance=0.111551 real_mean=0.000000 synthetic_mean=0.270933 abs_mean_diff=0.270933
+2026-06-19 19:26:23 | INFO |   education-num | importance=0.043921 real_mean=-0.000000 synthetic_mean=0.139722 abs_mean_diff=0.139722
+2026-06-19 19:26:23 | INFO |   workclass=Unknown | importance=0.014746 real_mean=0.057317 synthetic_mean=0.170301 abs_mean_diff=0.112984
+2026-06-19 19:26:23 | INFO |   occupation=Unknown | importance=0.014235 real_mean=0.057548 synthetic_mean=0.177941 abs_mean_diff=0.120393
+2026-06-19 19:26:23 | INFO |   age | importance=0.013937 real_mean=0.000000 synthetic_mean=0.100792 abs_mean_diff=0.100792
+2026-06-19 19:26:23 | INFO |   race=Amer-Indian-Eskimo | importance=0.012534 real_mean=0.009828 synthetic_mean=0.158669 abs_mean_diff=0.148841
+2026-06-19 19:26:23 | INFO |   education=Some-college | importance=0.008681 real_mean=0.224816 synthetic_mean=0.063613 abs_mean_diff=0.161202
+2026-06-19 19:26:23 | INFO |   relationship=Own-child | importance=0.006905 real_mean=0.156787 synthetic_mean=0.283861 abs_mean_diff=0.127073
+2026-06-19 19:26:23 | INFO |   native-country=United-States | importance=0.006082 real_mean=0.895577 synthetic_mean=0.994241 abs_mean_diff=0.098664
+2026-06-19 19:26:23 | INFO |   marital-status=Married-civ-spouse | importance=0.005797 real_mean=0.461456 synthetic_mean=0.392391 abs_mean_diff=0.069065
+2026-06-19 19:26:23 | INFO |   education=11th | importance=0.005530 real_mean=0.035665 synthetic_mean=0.118550 abs_mean_diff=0.082885
+2026-06-19 19:26:23 | INFO |   relationship=Husband | importance=0.004476 real_mean=0.405329 synthetic_mean=0.383331 abs_mean_diff=0.021998
+2026-06-19 19:26:23 | INFO |   workclass=Private | importance=0.004350 real_mean=0.696176 synthetic_mean=0.646806 abs_mean_diff=0.049370
+2026-06-19 19:26:23 | INFO |   education=HS-grad | importance=0.004324 real_mean=0.320716 synthetic_mean=0.413621 abs_mean_diff=0.092905
+2026-06-19 19:26:23 | INFO |   marital-status=Widowed | importance=0.003880 real_mean=0.030866 synthetic_mean=0.086187 abs_mean_diff=0.055321
+2026-06-19 19:26:23 | INFO |   workclass=Self-emp-not-inc | importance=0.003492 real_mean=0.078394 synthetic_mean=0.018773 abs_mean_diff=0.059621
+2026-06-19 19:26:23 | INFO |   income=<=50K | importance=0.003150 real_mean=0.759175 synthetic_mean=0.759175 abs_mean_diff=0.000000
+2026-06-19 19:26:24 | INFO | Efficacy cgan_checkpoint_epoch_80 seed=123 real_auc=0.9005 synthetic_auc=0.6632 ratio=0.7365
+2026-06-19 19:26:24 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_checkpoint_epoch_90_123.csv
+2026-06-19 19:26:24 | INFO | Top category frequency mismatches for cgan_checkpoint_epoch_90 seed=123
+2026-06-19 19:26:24 | INFO |   education=Some-college real=0.224816 synthetic=0.393389 abs_diff=0.168573
+2026-06-19 19:26:24 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.258868 abs_diff=0.123733
+2026-06-19 19:26:24 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.250038 abs_diff=0.122121
+2026-06-19 19:26:24 | INFO |   occupation=Tech-support real=0.028217 synthetic=0.147267 abs_diff=0.119049
+2026-06-19 19:26:24 | INFO |   native-country=United-States real=0.895577 synthetic=0.999770 abs_diff=0.104192
+2026-06-19 19:26:24 | INFO |   race=White real=0.853501 synthetic=0.954238 abs_diff=0.100737
+2026-06-19 19:26:24 | INFO |   workclass=Private real=0.696176 synthetic=0.784168 abs_diff=0.087991
+2026-06-19 19:26:24 | INFO |   occupation=Sales real=0.112101 synthetic=0.198672 abs_diff=0.086571
+2026-06-19 19:26:24 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.383446 abs_diff=0.078010
+2026-06-19 19:26:24 | INFO |   workclass=Self-emp-not-inc real=0.078394 synthetic=0.151566 abs_diff=0.073173
+2026-06-19 19:26:24 | INFO |   relationship=Own-child real=0.156787 synthetic=0.224163 abs_diff=0.067376
+2026-06-19 19:26:24 | INFO |   occupation=Unknown real=0.057548 synthetic=0.000000 abs_diff=0.057548
+2026-06-19 19:26:24 | INFO |   workclass=Unknown real=0.057317 synthetic=0.000000 abs_diff=0.057317
+2026-06-19 19:26:24 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.069218 abs_diff=0.056780
+2026-06-19 19:26:24 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.059928 abs_diff=0.054592
+2026-06-19 19:26:24 | INFO |   race=Black real=0.096706 synthetic=0.045032 abs_diff=0.051674
+2026-06-19 19:26:24 | INFO |   relationship=Wife real=0.049294 synthetic=0.000768 abs_diff=0.048526
+2026-06-19 19:26:24 | INFO |   occupation=Other-service real=0.102887 synthetic=0.055129 abs_diff=0.047758
+2026-06-19 19:26:24 | INFO |   occupation=Transport-moving real=0.048564 synthetic=0.003263 abs_diff=0.045301
+2026-06-19 19:26:24 | INFO |   workclass=Local-gov real=0.064765 synthetic=0.023764 abs_diff=0.041001
+2026-06-19 19:26:24 | INFO | Decoded synthetic validation passed for cgan_checkpoint_epoch_90 seed=123
+2026-06-19 19:26:24 | INFO | Normalized evaluation rows for cgan_checkpoint_epoch_90 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:26:24 | INFO | Evaluation sanity check for cgan_checkpoint_epoch_90 seed=123
+2026-06-19 19:26:24 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:26:24 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:26:24 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:26:24 | INFO | Number of evaluation columns: 115
+2026-06-19 19:26:24 | INFO | Real zero-variance columns for cgan_checkpoint_epoch_90 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:24 | INFO | Synthetic zero-variance columns for cgan_checkpoint_epoch_90 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'workclass=Unknown', 'education=1st-4th', 'education=5th-6th', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'occupation=Unknown', 'relationship=Unknown', 'race=Other', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=Puerto-Rico', 'native-country=Canada', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Iran', 'native-country=Honduras', 'native-country=Italy', 'native-country=Poland', 'native-country=Jamaica', 'native-country=Vietnam', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:24 | INFO | Columns zero-variance only in synthetic for cgan_checkpoint_epoch_90 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'workclass=Unknown', 'education=1st-4th', 'education=5th-6th', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'occupation=Unknown', 'race=Other', 'native-country=Cambodia', 'native-country=Puerto-Rico', 'native-country=Canada', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Iran', 'native-country=Honduras', 'native-country=Italy', 'native-country=Poland', 'native-country=Jamaica', 'native-country=Vietnam', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=France', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:26:24 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_checkpoint_epoch_90_123.csv
+2026-06-19 19:26:25 | INFO | Detection cgan_checkpoint_epoch_90 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:26:26 | INFO | Detection cgan_checkpoint_epoch_90 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:26:27 | INFO | Detection cgan_checkpoint_epoch_90 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:26:27 | INFO | Detection cgan_checkpoint_epoch_90 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:26:27 | INFO | Detection cgan_checkpoint_epoch_90 seed=123 average AUC=1.0000
+2026-06-19 19:26:28 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_checkpoint_epoch_90_123.csv
+2026-06-19 19:26:28 | INFO | Top 20 detection features for cgan_checkpoint_epoch_90 seed=123
+2026-06-19 19:26:28 | INFO |   capital-loss | importance=0.270525 real_mean=-0.000000 synthetic_mean=-0.181324 abs_mean_diff=0.181324
+2026-06-19 19:26:28 | INFO |   capital-gain | importance=0.256022 real_mean=-0.000000 synthetic_mean=-0.113743 abs_mean_diff=0.113743
+2026-06-19 19:26:28 | INFO |   education-num | importance=0.103015 real_mean=-0.000000 synthetic_mean=0.172442 abs_mean_diff=0.172442
+2026-06-19 19:26:28 | INFO |   hours-per-week | importance=0.101737 real_mean=0.000000 synthetic_mean=-0.265734 abs_mean_diff=0.265734
+2026-06-19 19:26:28 | INFO |   fnlwgt | importance=0.070712 real_mean=-0.000000 synthetic_mean=-0.677432 abs_mean_diff=0.677432
+2026-06-19 19:26:28 | INFO |   age | importance=0.051412 real_mean=0.000000 synthetic_mean=0.257531 abs_mean_diff=0.257531
+2026-06-19 19:26:28 | INFO |   native-country=United-States | importance=0.009872 real_mean=0.895577 synthetic_mean=0.999770 abs_mean_diff=0.104192
+2026-06-19 19:26:28 | INFO |   income=>50K | importance=0.009786 real_mean=0.240825 synthetic_mean=0.240825 abs_mean_diff=0.000000
+2026-06-19 19:26:28 | INFO |   education=HS-grad | importance=0.009720 real_mean=0.320716 synthetic_mean=0.328701 abs_mean_diff=0.007985
+2026-06-19 19:26:28 | INFO |   marital-status=Married-civ-spouse | importance=0.008444 real_mean=0.461456 synthetic_mean=0.383446 abs_mean_diff=0.078010
+2026-06-19 19:26:28 | INFO |   education=Some-college | importance=0.008395 real_mean=0.224816 synthetic_mean=0.393389 abs_mean_diff=0.168573
+2026-06-19 19:26:28 | INFO |   relationship=Husband | importance=0.007935 real_mean=0.405329 synthetic_mean=0.382717 abs_mean_diff=0.022612
+2026-06-19 19:26:28 | INFO |   occupation=Tech-support | importance=0.007265 real_mean=0.028217 synthetic_mean=0.147267 abs_mean_diff=0.119049
+2026-06-19 19:26:28 | INFO |   income=<=50K | importance=0.007076 real_mean=0.759175 synthetic_mean=0.759175 abs_mean_diff=0.000000
+2026-06-19 19:26:28 | INFO |   occupation=Prof-specialty | importance=0.005932 real_mean=0.127918 synthetic_mean=0.250038 abs_mean_diff=0.122121
+2026-06-19 19:26:28 | INFO |   marital-status=Divorced | importance=0.005197 real_mean=0.135135 synthetic_mean=0.258868 abs_mean_diff=0.123733
+2026-06-19 19:26:28 | INFO |   occupation=Unknown | importance=0.005008 real_mean=0.057548 synthetic_mean=0.000000 abs_mean_diff=0.057548
+2026-06-19 19:26:28 | INFO |   workclass=Private | importance=0.004982 real_mean=0.696176 synthetic_mean=0.784168 abs_mean_diff=0.087991
+2026-06-19 19:26:28 | INFO |   workclass=Unknown | importance=0.004011 real_mean=0.057317 synthetic_mean=0.000000 abs_mean_diff=0.057317
+2026-06-19 19:26:28 | INFO |   race=White | importance=0.003969 real_mean=0.853501 synthetic_mean=0.954238 abs_mean_diff=0.100737
+2026-06-19 19:26:30 | INFO | Efficacy cgan_checkpoint_epoch_90 seed=123 real_auc=0.9005 synthetic_auc=0.6617 ratio=0.7348
+2026-06-19 19:26:30 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_checkpoint_epoch_100_123.csv
+2026-06-19 19:26:30 | INFO | Top category frequency mismatches for cgan_checkpoint_epoch_100 seed=123
+2026-06-19 19:26:30 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.379645 abs_diff=0.126190
+2026-06-19 19:26:30 | INFO |   education=HS-grad real=0.320716 synthetic=0.194564 abs_diff=0.126152
+2026-06-19 19:26:30 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.419264 abs_diff=0.090986
+2026-06-19 19:26:30 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.028947 abs_diff=0.085573
+2026-06-19 19:26:30 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.025491 abs_diff=0.078778
+2026-06-19 19:26:30 | INFO |   native-country=Canada real=0.003801 synthetic=0.082425 abs_diff=0.078624
+2026-06-19 19:26:30 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.203471 abs_diff=0.077472
+2026-06-19 19:26:30 | INFO |   race=White real=0.853501 synthetic=0.929361 abs_diff=0.075860
+2026-06-19 19:26:30 | INFO |   occupation=Unknown real=0.057548 synthetic=0.127495 abs_diff=0.069948
+2026-06-19 19:26:30 | INFO |   race=Black real=0.096706 synthetic=0.031519 abs_diff=0.065187
+2026-06-19 19:26:30 | INFO |   marital-status=Married-civ-spouse real=0.461456 synthetic=0.398802 abs_diff=0.062654
+2026-06-19 19:26:30 | INFO |   occupation=Other-service real=0.102887 synthetic=0.040886 abs_diff=0.062001
+2026-06-19 19:26:30 | INFO |   workclass=Unknown real=0.057317 synthetic=0.113636 abs_diff=0.056319
+2026-06-19 19:26:30 | INFO |   education=12th real=0.013014 synthetic=0.067376 abs_diff=0.054361
+2026-06-19 19:26:30 | INFO |   relationship=Wife real=0.049294 synthetic=0.001152 abs_diff=0.048142
+2026-06-19 19:26:30 | INFO |   sex=Female real=0.331311 synthetic=0.283822 abs_diff=0.047489
+2026-06-19 19:26:30 | INFO |   sex=Male real=0.668689 synthetic=0.716139 abs_diff=0.047451
+2026-06-19 19:26:30 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.174639 abs_diff=0.046721
+2026-06-19 19:26:30 | INFO |   education=Doctorate real=0.012669 synthetic=0.056741 abs_diff=0.044072
+2026-06-19 19:26:30 | INFO |   education=Bachelors real=0.166040 synthetic=0.208385 abs_diff=0.042345
+2026-06-19 19:26:30 | INFO | Decoded synthetic validation passed for cgan_checkpoint_epoch_100 seed=123
+2026-06-19 19:26:30 | INFO | Normalized evaluation rows for cgan_checkpoint_epoch_100 seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:26:30 | INFO | Evaluation sanity check for cgan_checkpoint_epoch_100 seed=123
+2026-06-19 19:26:30 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:26:30 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:26:30 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:26:30 | INFO | Number of evaluation columns: 115
+2026-06-19 19:26:30 | INFO | Real zero-variance columns for cgan_checkpoint_epoch_100 seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:30 | INFO | Synthetic zero-variance columns for cgan_checkpoint_epoch_100 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Preschool', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'native-country=Cambodia', 'native-country=England', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Greece', 'native-country=South', 'native-country=Honduras', 'native-country=Ireland', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:30 | INFO | Columns zero-variance only in synthetic for cgan_checkpoint_epoch_100 seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=Preschool', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=England', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=India', 'native-country=Greece', 'native-country=South', 'native-country=Honduras', 'native-country=Ireland', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:26:30 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_checkpoint_epoch_100_123.csv
+2026-06-19 19:26:31 | INFO | Detection cgan_checkpoint_epoch_100 seed=123 fold=1 AUC=1.0000
+2026-06-19 19:26:32 | INFO | Detection cgan_checkpoint_epoch_100 seed=123 fold=2 AUC=1.0000
+2026-06-19 19:26:32 | INFO | Detection cgan_checkpoint_epoch_100 seed=123 fold=3 AUC=1.0000
+2026-06-19 19:26:33 | INFO | Detection cgan_checkpoint_epoch_100 seed=123 fold=4 AUC=1.0000
+2026-06-19 19:26:33 | INFO | Detection cgan_checkpoint_epoch_100 seed=123 average AUC=1.0000
+2026-06-19 19:26:34 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_checkpoint_epoch_100_123.csv
+2026-06-19 19:26:34 | INFO | Top 20 detection features for cgan_checkpoint_epoch_100 seed=123
+2026-06-19 19:26:34 | INFO |   capital-loss | importance=0.255269 real_mean=-0.000000 synthetic_mean=-0.171794 abs_mean_diff=0.171794
+2026-06-19 19:26:34 | INFO |   fnlwgt | importance=0.244582 real_mean=-0.000000 synthetic_mean=1.532589 abs_mean_diff=1.532589
+2026-06-19 19:26:34 | INFO |   capital-gain | importance=0.216097 real_mean=-0.000000 synthetic_mean=0.043616 abs_mean_diff=0.043616
+2026-06-19 19:26:34 | INFO |   hours-per-week | importance=0.074754 real_mean=0.000000 synthetic_mean=-0.278663 abs_mean_diff=0.278663
+2026-06-19 19:26:34 | INFO |   education-num | importance=0.052475 real_mean=-0.000000 synthetic_mean=0.078283 abs_mean_diff=0.078283
+2026-06-19 19:26:34 | INFO |   age | importance=0.021561 real_mean=0.000000 synthetic_mean=-0.189144 abs_mean_diff=0.189144
+2026-06-19 19:26:34 | INFO |   marital-status=Married-civ-spouse | importance=0.015839 real_mean=0.461456 synthetic_mean=0.398802 abs_mean_diff=0.062654
+2026-06-19 19:26:34 | INFO |   relationship=Husband | importance=0.009120 real_mean=0.405329 synthetic_mean=0.384521 abs_mean_diff=0.020808
+2026-06-19 19:26:34 | INFO |   marital-status=Never-married | importance=0.008218 real_mean=0.328279 synthetic_mean=0.419264 abs_mean_diff=0.090986
+2026-06-19 19:26:34 | INFO |   education=HS-grad | importance=0.008142 real_mean=0.320716 synthetic_mean=0.194564 abs_mean_diff=0.126152
+2026-06-19 19:26:34 | INFO |   occupation=Unknown | importance=0.006535 real_mean=0.057548 synthetic_mean=0.127495 abs_mean_diff=0.069948
+2026-06-19 19:26:34 | INFO |   income=>50K | importance=0.005372 real_mean=0.240825 synthetic_mean=0.240825 abs_mean_diff=0.000000
+2026-06-19 19:26:34 | INFO |   relationship=Own-child | importance=0.005174 real_mean=0.156787 synthetic_mean=0.166884 abs_mean_diff=0.010097
+2026-06-19 19:26:34 | INFO |   native-country=Canada | importance=0.005124 real_mean=0.003801 synthetic_mean=0.082425 abs_mean_diff=0.078624
+2026-06-19 19:26:34 | INFO |   relationship=Wife | importance=0.004739 real_mean=0.049294 synthetic_mean=0.001152 abs_mean_diff=0.048142
+2026-06-19 19:26:34 | INFO |   income=<=50K | importance=0.004683 real_mean=0.759175 synthetic_mean=0.759175 abs_mean_diff=0.000000
+2026-06-19 19:26:34 | INFO |   occupation=Adm-clerical | importance=0.004437 real_mean=0.114519 synthetic_mean=0.028947 abs_mean_diff=0.085573
+2026-06-19 19:26:34 | INFO |   education=12th | importance=0.004194 real_mean=0.013014 synthetic_mean=0.067376 abs_mean_diff=0.054361
+2026-06-19 19:26:34 | INFO |   occupation=Craft-repair | importance=0.003992 real_mean=0.125998 synthetic_mean=0.203471 abs_mean_diff=0.077472
+2026-06-19 19:26:34 | INFO |   sex=Female | importance=0.003944 real_mean=0.331311 synthetic_mean=0.283822 abs_mean_diff=0.047489
+2026-06-19 19:26:35 | INFO | Efficacy cgan_checkpoint_epoch_100 seed=123 real_auc=0.9005 synthetic_auc=0.6726 ratio=0.7469
+2026-06-19 19:26:35 | INFO | All checkpoint detection AUC values are identical within 1.0e-04; selected checkpoint by highest efficacy.
+2026-06-19 19:26:35 | INFO | Checkpoint selection table for cgan seed=123
+2026-06-19 19:26:35 | INFO |   epoch=70 detection=1.000000 efficacy=0.892503 real_auc=0.900518 synthetic_auc=0.803715 selected=True
+2026-06-19 19:26:35 | INFO |   epoch=20 detection=1.000000 efficacy=0.876958 real_auc=0.900518 synthetic_auc=0.789717 selected=False
+2026-06-19 19:26:35 | INFO |   epoch=30 detection=1.000000 efficacy=0.828897 real_auc=0.900518 synthetic_auc=0.746437 selected=False
+2026-06-19 19:26:35 | INFO |   epoch=60 detection=1.000000 efficacy=0.821577 real_auc=0.900518 synthetic_auc=0.739845 selected=False
+2026-06-19 19:26:35 | INFO |   epoch=40 detection=1.000000 efficacy=0.770028 real_auc=0.900518 synthetic_auc=0.693424 selected=False
+2026-06-19 19:26:35 | INFO |   epoch=100 detection=1.000000 efficacy=0.746860 real_auc=0.900518 synthetic_auc=0.672561 selected=False
+2026-06-19 19:26:35 | INFO |   epoch=80 detection=1.000000 efficacy=0.736472 real_auc=0.900518 synthetic_auc=0.663206 selected=False
+2026-06-19 19:26:35 | INFO |   epoch=90 detection=1.000000 efficacy=0.734771 real_auc=0.900518 synthetic_auc=0.661675 selected=False
+2026-06-19 19:26:35 | INFO |   epoch=50 detection=1.000000 efficacy=0.659416 real_auc=0.900518 synthetic_auc=0.593816 selected=False
+2026-06-19 19:26:35 | INFO |   epoch=10 detection=1.000000 efficacy=0.657577 real_auc=0.900518 synthetic_auc=0.592160 selected=False
+2026-06-19 19:26:35 | INFO | Selected best cgan checkpoint for seed=123: epoch=70 detection_auc=1.0000 efficacy=0.8925
+2026-06-19 19:26:36 | INFO | Saved category frequency comparison to /home/smadjali/DL/HW4/outputs/metrics/category_frequency_comparison_cgan_123.csv
+2026-06-19 19:26:36 | INFO | Top category frequency mismatches for cgan seed=123
+2026-06-19 19:26:36 | INFO |   education=Assoc-voc real=0.041884 synthetic=0.227388 abs_diff=0.185504
+2026-06-19 19:26:36 | INFO |   marital-status=Never-married real=0.328279 synthetic=0.506949 abs_diff=0.178670
+2026-06-19 19:26:36 | INFO |   occupation=Prof-specialty real=0.127918 synthetic=0.303900 abs_diff=0.175983
+2026-06-19 19:26:36 | INFO |   relationship=Husband real=0.405329 synthetic=0.253455 abs_diff=0.151873
+2026-06-19 19:26:36 | INFO |   relationship=Not-in-family real=0.253455 synthetic=0.389742 abs_diff=0.136287
+2026-06-19 19:26:36 | INFO |   education=HS-grad real=0.320716 synthetic=0.190034 abs_diff=0.130682
+2026-06-19 19:26:36 | INFO |   occupation=Handlers-cleaners real=0.041999 synthetic=0.172067 abs_diff=0.130068
+2026-06-19 19:26:36 | INFO |   sex=Female real=0.331311 synthetic=0.452396 abs_diff=0.121084
+2026-06-19 19:26:36 | INFO |   sex=Male real=0.668689 synthetic=0.547604 abs_diff=0.121084
+2026-06-19 19:26:36 | INFO |   marital-status=Divorced real=0.135135 synthetic=0.042806 abs_diff=0.092330
+2026-06-19 19:26:36 | INFO |   native-country=United-States real=0.895577 synthetic=0.986986 abs_diff=0.091408
+2026-06-19 19:26:36 | INFO |   relationship=Wife real=0.049294 synthetic=0.140203 abs_diff=0.090909
+2026-06-19 19:26:36 | INFO |   occupation=Craft-repair real=0.125998 synthetic=0.035435 abs_diff=0.090564
+2026-06-19 19:26:36 | INFO |   education=Masters real=0.052710 synthetic=0.143236 abs_diff=0.090525
+2026-06-19 19:26:36 | INFO |   workclass=Local-gov real=0.064765 synthetic=0.150799 abs_diff=0.086033
+2026-06-19 19:26:36 | INFO |   occupation=Adm-clerical real=0.114519 synthetic=0.028793 abs_diff=0.085726
+2026-06-19 19:26:36 | INFO |   occupation=Protective-serv real=0.020232 synthetic=0.098127 abs_diff=0.077895
+2026-06-19 19:26:36 | INFO |   relationship=Unmarried real=0.104269 synthetic=0.028294 abs_diff=0.075975
+2026-06-19 19:26:36 | INFO |   occupation=Other-service real=0.102887 synthetic=0.028678 abs_diff=0.074209
+2026-06-19 19:26:36 | INFO |   occupation=Exec-managerial real=0.123196 synthetic=0.055551 abs_diff=0.067644
+2026-06-19 19:26:36 | INFO | Decoded synthetic validation passed for cgan seed=123
+2026-06-19 19:26:36 | INFO | Normalized evaluation rows for cgan seed=123: real=26048 synthetic=26048 dim=115
+2026-06-19 19:26:36 | INFO | Evaluation sanity check for cgan seed=123
+2026-06-19 19:26:36 | INFO | Real eval shape: (26048, 115)
+2026-06-19 19:26:36 | INFO | Synthetic eval shape: (26048, 115)
+2026-06-19 19:26:36 | INFO | Real columns == Synthetic columns: True
+2026-06-19 19:26:36 | INFO | Number of evaluation columns: 115
+2026-06-19 19:26:36 | INFO | Real zero-variance columns for cgan seed=123: ['education=Unknown', 'marital-status=Unknown', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:36 | INFO | Synthetic zero-variance columns for cgan seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=5th-6th', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']
+2026-06-19 19:26:36 | INFO | Columns zero-variance only in synthetic for cgan seed=123: ['workclass=Without-pay', 'workclass=Never-worked', 'education=5th-6th', 'marital-status=Married-AF-spouse', 'occupation=Armed-Forces', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong']
+2026-06-19 19:26:36 | INFO | Saved zero-variance diagnostics to /home/smadjali/DL/HW4/outputs/metrics/zero_variance_columns_cgan_123.csv
+2026-06-19 19:26:37 | INFO | Detection cgan seed=123 fold=1 AUC=1.0000
+2026-06-19 19:26:38 | INFO | Detection cgan seed=123 fold=2 AUC=1.0000
+2026-06-19 19:26:38 | INFO | Detection cgan seed=123 fold=3 AUC=1.0000
+2026-06-19 19:26:39 | INFO | Detection cgan seed=123 fold=4 AUC=1.0000
+2026-06-19 19:26:39 | INFO | Detection cgan seed=123 average AUC=1.0000
+2026-06-19 19:26:40 | INFO | Saved detection feature diagnostics to /home/smadjali/DL/HW4/outputs/metrics/detection_feature_importance_cgan_123.csv
+2026-06-19 19:26:40 | INFO | Top 20 detection features for cgan seed=123
+2026-06-19 19:26:40 | INFO |   capital-gain | importance=0.283291 real_mean=-0.000000 synthetic_mean=0.132134 abs_mean_diff=0.132134
+2026-06-19 19:26:40 | INFO |   capital-loss | importance=0.229273 real_mean=-0.000000 synthetic_mean=-0.228747 abs_mean_diff=0.228747
+2026-06-19 19:26:40 | INFO |   hours-per-week | importance=0.108705 real_mean=0.000000 synthetic_mean=-0.468629 abs_mean_diff=0.468629
+2026-06-19 19:26:40 | INFO |   age | importance=0.095397 real_mean=0.000000 synthetic_mean=-0.996311 abs_mean_diff=0.996311
+2026-06-19 19:26:40 | INFO |   education-num | importance=0.056692 real_mean=-0.000000 synthetic_mean=0.336765 abs_mean_diff=0.336765
+2026-06-19 19:26:40 | INFO |   fnlwgt | importance=0.049310 real_mean=-0.000000 synthetic_mean=-0.196549 abs_mean_diff=0.196549
+2026-06-19 19:26:40 | INFO |   education=Assoc-voc | importance=0.029370 real_mean=0.041884 synthetic_mean=0.227388 abs_mean_diff=0.185504
+2026-06-19 19:26:40 | INFO |   marital-status=Never-married | importance=0.013525 real_mean=0.328279 synthetic_mean=0.506949 abs_mean_diff=0.178670
+2026-06-19 19:26:40 | INFO |   occupation=Handlers-cleaners | importance=0.012580 real_mean=0.041999 synthetic_mean=0.172067 abs_mean_diff=0.130068
+2026-06-19 19:26:40 | INFO |   relationship=Husband | importance=0.010026 real_mean=0.405329 synthetic_mean=0.253455 abs_mean_diff=0.151873
+2026-06-19 19:26:40 | INFO |   marital-status=Married-civ-spouse | importance=0.008827 real_mean=0.461456 synthetic_mean=0.403947 abs_mean_diff=0.057509
+2026-06-19 19:26:40 | INFO |   occupation=Prof-specialty | importance=0.005803 real_mean=0.127918 synthetic_mean=0.303900 abs_mean_diff=0.175983
+2026-06-19 19:26:40 | INFO |   occupation=Protective-serv | importance=0.005362 real_mean=0.020232 synthetic_mean=0.098127 abs_mean_diff=0.077895
+2026-06-19 19:26:40 | INFO |   workclass=Unknown | importance=0.005232 real_mean=0.057317 synthetic_mean=0.001536 abs_mean_diff=0.055782
+2026-06-19 19:26:40 | INFO |   relationship=Not-in-family | importance=0.005227 real_mean=0.253455 synthetic_mean=0.389742 abs_mean_diff=0.136287
+2026-06-19 19:26:40 | INFO |   native-country=United-States | importance=0.005085 real_mean=0.895577 synthetic_mean=0.986986 abs_mean_diff=0.091408
+2026-06-19 19:26:40 | INFO |   education=Some-college | importance=0.004666 real_mean=0.224816 synthetic_mean=0.243320 abs_mean_diff=0.018504
+2026-06-19 19:26:40 | INFO |   occupation=Adm-clerical | importance=0.004598 real_mean=0.114519 synthetic_mean=0.028793 abs_mean_diff=0.085726
+2026-06-19 19:26:40 | INFO |   workclass=Private | importance=0.004409 real_mean=0.696176 synthetic_mean=0.760212 abs_mean_diff=0.064036
+2026-06-19 19:26:40 | INFO |   sex=Female | importance=0.004128 real_mean=0.331311 synthetic_mean=0.452396 abs_mean_diff=0.121084
+2026-06-19 19:26:41 | INFO | Efficacy cgan seed=123 real_auc=0.9005 synthetic_auc=0.8009 ratio=0.8894
+2026-06-19 19:26:45 | INFO | Correlation cgan seed=123 removing zero-variance columns: ['workclass=Without-pay', 'workclass=Never-worked', 'education=5th-6th', 'education=Unknown', 'marital-status=Married-AF-spouse', 'marital-status=Unknown', 'occupation=Armed-Forces', 'relationship=Unknown', 'race=Unknown', 'sex=Unknown', 'native-country=Cambodia', 'native-country=England', 'native-country=Puerto-Rico', 'native-country=Germany', 'native-country=Outlying-US(Guam-USVI-etc)', 'native-country=Japan', 'native-country=Greece', 'native-country=South', 'native-country=China', 'native-country=Cuba', 'native-country=Honduras', 'native-country=Mexico', 'native-country=Portugal', 'native-country=Ireland', 'native-country=Dominican-Republic', 'native-country=Laos', 'native-country=Ecuador', 'native-country=Taiwan', 'native-country=Haiti', 'native-country=Columbia', 'native-country=Hungary', 'native-country=Guatemala', 'native-country=Nicaragua', 'native-country=Scotland', 'native-country=Thailand', 'native-country=Yugoslavia', 'native-country=El-Salvador', 'native-country=Trinadad&Tobago', 'native-country=Peru', 'native-country=Hong', 'native-country=Holand-Netherlands']

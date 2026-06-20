@@ -1,0 +1,30 @@
+{
+  "experiment_name": "categorical_gumbel_softmax",
+  "seed": 42,
+  "categorical_strategy": "gumbel_softmax",
+  "epochs": 40,
+  "batch_size": 256,
+  "learning_rate": 0.0002,
+  "learning_rate_g": 0.0002,
+  "learning_rate_d": 0.0001,
+  "optimizer": "Adam",
+  "loss_function": "BCEWithLogitsLoss",
+  "generator_parameters": 89075,
+  "discriminator_parameters": 62721,
+  "training_time_seconds": 39.4445,
+  "final_generator_loss": 1.212110782370848,
+  "final_discriminator_loss": 0.5846727282977572,
+  "checkpoint_path": "/home/smadjali/DL/HW4/outputs/checkpoints/categorical_gumbel_softmax_seed_42.pt",
+  "loss_csv_path": "/home/smadjali/DL/HW4/outputs/metrics/loss_categorical_gumbel_softmax_seed_42.csv",
+  "feature_matching": false,
+  "feature_matching_lambda": 0.0,
+  "instance_noise_initial_std": 0.08,
+  "instance_noise_final_std": 0.0,
+  "real_label_smoothing": 0.9,
+  "checkpoint_paths": [
+    "/home/smadjali/DL/HW4/outputs/checkpoints/categorical_gumbel_softmax_seed_42_epoch_0010.pt",
+    "/home/smadjali/DL/HW4/outputs/checkpoints/categorical_gumbel_softmax_seed_42_epoch_0020.pt",
+    "/home/smadjali/DL/HW4/outputs/checkpoints/categorical_gumbel_softmax_seed_42_epoch_0030.pt",
+    "/home/smadjali/DL/HW4/outputs/checkpoints/categorical_gumbel_softmax_seed_42_epoch_0040.pt"
+  ]
+}
