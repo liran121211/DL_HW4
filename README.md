@@ -102,7 +102,7 @@ python -m src.run_all --data_path data/adult.arff --epochs 20 --skip_auxiliary
 ```
 
 Debug the evaluation path in isolation (seed 42, GAN only, stops before cGAN
-and auxiliary experiments — useful when detection AUC looks suspicious):
+and auxiliary experiments - useful when detection AUC looks suspicious):
 
 ```bash
 python -m src.run_all --data_path data/adult.arff --debug_eval --epochs 20
@@ -130,30 +130,30 @@ edited there for finer control than the CLI exposes.
 
 For each seed in `config.seeds`:
 
-1. **Load & split** — read the ARFF file, take a stratified train/test split
+1. **Load & split** - read the ARFF file, take a stratified train/test split
    on `income`, optionally subsample for smoke tests.
-2. **Preprocess** — `AdultPreprocessor` standardizes continuous columns and
+2. **Preprocess** - `AdultPreprocessor` standardizes continuous columns and
    one-hot encodes categorical columns using the fixed ARFF-header category
    set; it also exposes an `inverse_transform` to decode generated rows back
    to human-readable tabular form.
-3. **Train the GAN** — an MLP generator produces encoded rows from noise; a
+3. **Train the GAN** - an MLP generator produces encoded rows from noise; a
    matching MLP discriminator scores real vs. fake. Categorical blocks of the
    generator output go through Gumbel-Softmax (default) or plain softmax
    instead of argmax, since argmax has no gradient back to the generator.
-4. **Train the cGAN** — the same architecture, conditioned on a one-hot
+4. **Train the cGAN** - the same architecture, conditioned on a one-hot
    `income` label fed to both generator and discriminator.
-5. **Generate & decode** — sample encoded rows, decode them to hard tabular
+5. **Generate & decode** - sample encoded rows, decode them to hard tabular
    values with the fitted preprocessor, then re-encode with the same pipeline
    used for real data, so evaluation never compares real one-hot vectors
    against synthetic soft probabilities.
-6. **Evaluate** — Random Forest detection AUC (can a classifier tell real from
+6. **Evaluate** - Random Forest detection AUC (can a classifier tell real from
    synthetic apart?), downstream classification efficacy ratio, marginal
    distribution and correlation-matrix comparisons, and diagnostic checks for
    zero-variance columns and category-frequency drift.
 7. **Run auxiliary experiments** (first seed only, unless `--skip_auxiliary`):
    categorical strategy comparison, mode-collapse induction/mitigation, and
    the open-ended feature-matching modification.
-8. **Aggregate** — consolidated CSVs across all seeds/models for the final
+8. **Aggregate** - consolidated CSVs across all seeds/models for the final
    report.
 
 ## Experiments
@@ -168,12 +168,12 @@ generator's categorical output head, measuring per-feature entropy
 
 Three controlled runs on the same data/seed, compared head-to-head:
 
-- **Baseline** — default generator/discriminator capacity.
-- **Induced collapse** — a deliberately under-capacity generator
+- **Baseline** - default generator/discriminator capacity.
+- **Induced collapse** - a deliberately under-capacity generator
   (`hidden_dims=(16,)`) against an over-capacity discriminator
   (`hidden_dims=(256, 256)`) trained `d_steps=5` times per generator step,
   which starves the generator and drives down output diversity.
-- **Mitigated** — the same induced-collapse architecture plus a
+- **Mitigated** - the same induced-collapse architecture plus a
   feature-matching loss term (`feature_matching=True`), which trains the
   generator to match the discriminator's hidden-feature statistics instead of
   only chasing the decision boundary.
